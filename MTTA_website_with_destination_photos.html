@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mountain Tour & Travel Agency | MTTA</title>
+<style>
+:root{--green:#123b2a;--gold:#c69a3a;--ink:#101713;--cream:#f5f2e9}*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f2e9;color:#17211d}header{background:#071b13;color:white;padding:14px 6%;display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap}
+header img{width:150px;max-height:85px;object-fit:contain}nav a{color:#f5e5bd;text-decoration:none;margin:8px;font-size:14px}
+.hero{padding:78px 7%;background:linear-gradient(100deg,rgba(4,25,17,.94),rgba(4,25,17,.55)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero h1{font-size:clamp(34px,6vw,62px);max-width:800px;margin:0 0 14px}.hero p{font-size:18px;max-width:650px;line-height:1.6}.btn{display:inline-block;background:var(--gold);color:#101713;padding:13px 22px;border-radius:4px;text-decoration:none;font-weight:bold}
+section{padding:48px 7%}h2{color:var(--green);font-size:30px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tile{background:white;border:1px solid #e4dfd1;padding:20px;border-radius:9px;box-shadow:0 5px 18px #18291b0d}.tile h3{color:var(--green);margin-top:0}.tile p{line-height:1.5;color:#4f5b54}
+footer{background:#071b13;color:#f5e5bd;padding:28px 7%;line-height:1.8}.muted{color:#66736b}
+
+/* Destination photography cards */
+#destinations{background:#fbfaf6}
+.destination-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.destination-card{background:#fff;border:1px solid #e8e2d5;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(13,38,26,.08);transition:transform .22s ease,box-shadow .22s ease;padding:0}
+.destination-card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(13,38,26,.14)}
+.destination-card .photo-wrap{height:190px;overflow:hidden;background:#dce5dc}
+.destination-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.destination-card:hover img{transform:scale(1.045)}
+.destination-card .destination-copy{padding:18px 19px 20px}
+.destination-card h3{margin:0 0 9px;color:var(--green);font-size:21px}
+.destination-card p{line-height:1.55;color:#4f5b54;margin:0 0 10px}
+.destination-card .muted{font-size:13px;margin:0;color:#7a827b}
+.section-intro{max-width:720px;color:#59665e;line-height:1.65;margin-top:-8px;margin-bottom:25px}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{display:flex;flex-wrap:wrap;justify-content:center}nav a{margin:6px}.hero{padding:62px 7%}.destination-card .photo-wrap{height:205px}}
+
+</style></head><body>
+<header><img src="mtta-logo.png" alt="MTTA company logo"><nav><a href="#home">Home</a><a href="#services">Services</a><a href="#destinations">Destinations</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<div class="hero" id="home"><h1>Journeys Beyond the Ordinary</h1><p>Discover Northeast India and beyond with Mountain Tour & Travel Agency. Thoughtful travel planning, memorable journeys and helpful booking assistance.</p><a class="btn" href="https://wa.me/916002389420">Enquire on WhatsApp</a></div>
+<section id="services"><h2>Our Services</h2><div class="grid">
+<div class="tile"><h3>Honeymoon Packages</h3><p>Romantic escapes planned around your dates and preferences.</p></div>
+<div class="tile"><h3>Flight Tickets</h3><p>Flight booking assistance for your travel plans.</p></div>
+<div class="tile"><h3>Bus Tickets</h3><p>Intercity and regional bus ticket assistance.</p></div>
+<div class="tile"><h3>Train Tickets</h3><p>Rail journey planning and ticket assistance.</p></div>
+<div class="tile"><h3>Corporate Events</h3><p>Group movement and event travel coordination.</p></div>
+<div class="tile"><h3>Car Rental</h3><p>Vehicle coordination for local and outstation journeys.</p></div>
+<div class="tile"><h3>Educational Tours</h3><p>Learning-focused group travel and heritage visits.</p></div>
+<div class="tile"><h3>Family Trips</h3><p>Comfortable holidays planned for families.</p></div>
+</div></section>
+<section id="destinations"><h2>Explore Destinations</h2><p class="section-intro">Find your next journey across the Eastern Himalayas, Northeast India and beyond. Explore our featured destinations and start planning your trip.</p><div class="destination-grid"><div class="tile destination-card"><div class="photo-wrap"><img src="https://arunachalguide.com/assets/visit-tawang.png" alt="Tawang Monastery surrounded by misty Himalayan mountains" loading="lazy"></div><div class="destination-copy"><h3>Tawang</h3><p>A high-altitude Himalayan destination known for mountain scenery, Buddhist heritage and the Tawang Monastery.</p><p class="muted">Arunachal Pradesh</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://www.muchbetteradventures.com/magazine/content/images/size/w1000/2025/05/Tiger-s-Nest-in-Bhutan.jpg" alt="Tiger’s Nest monastery in Bhutan" loading="lazy"></div><div class="destination-copy"><h3>Bhutan</h3><p>A Himalayan country known for monasteries, mountain landscapes, traditional architecture and distinctive cultural heritage.</p><p class="muted">Himalayan Kingdom</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://media.assettype.com/english-sentinelassam/import/h-upload/2021/10/19/261680-666858-rhino-033118.webp?auto=format%2Ccompress&enlarge=true&fit=max&h=675&w=1200" alt="One-horned rhinoceros in Kaziranga grassland" loading="lazy"></div><div class="destination-copy"><h3>Kaziranga</h3><p>A celebrated wildlife landscape and UNESCO World Heritage Site, known especially for its grasslands, wetlands and one-horned rhinoceros.</p><p class="muted">Assam</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Arunachal Pradesh</h3><p>A diverse Himalayan and eastern Himalayan state with mountains, rivers, forests and vibrant local cultures.</p><p class="muted">Northeast India</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://vishaltour.in/assets/images/destinations/manali-mountains.png" alt="Snow-capped mountains and green valley near Manali" loading="lazy"></div><div class="destination-copy"><h3>Manali</h3><p>A popular mountain town in the Kullu Valley, known for Himalayan views, riverside scenery and access to high mountain routes.</p><p class="muted">Himachal Pradesh</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Northeast India</h3><p>A region of eight states, rich in mountain landscapes, river valleys, biodiversity, heritage and cultural diversity.</p><p class="muted">India</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202602/69971313b1222-dzukou-valley-194134303-16x9.png?size=700%3A394" alt="Green rolling hills of Dzukou Valley in Nagaland" loading="lazy"></div><div class="destination-copy"><h3>Nagaland</h3><p>A hill state known for its Naga cultures, village traditions, craft heritage and mountain scenery.</p><p class="muted">Northeast India</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://static2.tripoto.com/media/filter/tst/img/2042125/SpotDocument/1672123819_1672123713175.jpg.webp" alt="Mountain river landscape near Roing" loading="lazy"></div><div class="destination-copy"><h3>Roing</h3><p>A scenic town in the Lower Dibang Valley region, with access to rivers, foothills, forests and cultural sites.</p><p class="muted">Arunachal Pradesh</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Namsai</h3><p>A town known for its Buddhist heritage and peaceful landscapes in eastern Arunachal Pradesh.</p><p class="muted">Arunachal Pradesh</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Dibrugarh</h3><p>An important Upper Assam city associated with tea gardens, the Brahmaputra landscape and regional culture.</p><p class="muted">Assam</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Charaideo</h3><p>A historic region associated with the Ahom dynasty and the mound-burial heritage of the Ahom royals.</p><p class="muted">Assam</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Sivasagar</h3><p>A historic Upper Assam town known for monuments and water bodies from the Ahom period.</p><p class="muted">Assam</p></div></div>
+<div class="tile destination-card"><div class="destination-copy"><h3>Majuli</h3><p>A river island in the Brahmaputra, known for satras, Neo-Vaishnavite heritage, crafts and riverine landscapes.</p><p class="muted">Assam</p></div></div>
+<div class="tile destination-card"><div class="photo-wrap"><img src="https://images.gujaratimidday.com/Image_GMD/images/2026/jan/Anini_d.jpg" alt="Green mountains and river valley in Anini, Dibang Valley" loading="lazy"></div><div class="destination-copy"><h3>Anini</h3><p>A remote mountain destination in the Dibang Valley region, valued for dramatic landscapes and a quieter travel experience.</p><p class="muted">Arunachal Pradesh</p></div></div></div></section>
+<section id="about"><h2>About MTTA</h2><p>Mountain Tour & Travel Agency (MTTA) is focused on travel planning across Northeast India and selected destinations beyond. Our promise: <strong>Three Brothers, One Dream – One Journey.</strong></p></section>
+<section id="contact"><h2>Contact & Booking</h2><p>For itinerary enquiries, availability and quotations, contact our team.</p><a class="btn" href="https://wa.me/916002389420">WhatsApp +91 6002389420</a><p class="muted">Please confirm travel dates, inclusions, permits, availability and final prices before payment.</p></section>
+<footer>Mountain Tour & Travel Agency (MTTA)<br>Three Brothers, One Dream – One Journey<br>WhatsApp: +91 6002389420</footer>
+</body></html>

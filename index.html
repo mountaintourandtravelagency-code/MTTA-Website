@@ -41,4 +41,94 @@ footer{background:#071b13;color:#f5e5bd;padding:28px 7%;line-height:1.8}.muted{c
 <section id="about"><h2>About MTTA</h2><p>Mountain Tour & Travel Agency (MTTA) is focused on travel planning across Northeast India and selected destinations beyond. Our promise: <strong>Three Brothers, One Dream – One Journey.</strong></p></section>
 <section id="contact"><h2>Contact & Booking</h2><p>For itinerary enquiries, availability and quotations, contact our team.</p><a class="btn" href="https://wa.me/916002389420">WhatsApp +91 6002389420</a><p class="muted">Please confirm travel dates, inclusions, permits, availability and final prices before payment.</p></section>
 <footer>Mountain Tour & Travel Agency (MTTA)<br>Three Brothers, One Dream – One Journey<br>WhatsApp: +91 6002389420</footer>
-</body></html>
+</body></h
+<section id="booking">
+  <h2>Customer Booking Form</h2>
+  <p>Plan your next journey with MTTA.</p>
+
+  <form id="bookingForm" class="tile">
+    <label>Customer Name</label>
+    <input name="customer_name" type="text" required placeholder="Enter your name">
+
+    <label>Mobile Number</label>
+    <input name="mobile" type="tel" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+
+    <label>Email</label>
+    <input name="email" type="email" placeholder="Enter your email">
+
+    <label>Destination</label>
+    <select name="destination" required>
+      <option value="">Select Destination</option>
+      <option>Tawang</option>
+      <option>Bhutan</option>
+      <option>Kaziranga</option>
+      <option>Meghalaya</option>
+      <option>Arunachal Pradesh</option>
+      <option>Manali</option>
+      <option>Nagaland</option>
+      <option>Roing</option>
+      <option>Namsai</option>
+      <option>Anini</option>
+      <option>Other</option>
+    </select>
+
+    <label>Travel Date</label>
+    <input name="travel_date" type="date" required>
+
+    <label>Number of Guests</label>
+    <input name="guests" type="number" min="1" value="1" required>
+
+    <button class="btn" type="submit">Submit Booking</button>
+    <p id="bookingMessage" role="status"></p>
+  </form>
+</section>
+
+<script>
+const SUPABASE_URL = 'https://mqdfkdgmoefcfcmncdhc.supabase.co';
+const SUPABASE_KEY = 'YOUR_PUBLISHABLE_KEY';
+
+const form = document.getElementById('bookingForm');
+const message = document.getElementById('bookingMessage');
+
+form.querySelector('[name="travel_date"]').min =
+  new Date().toISOString().split('T')[0];
+
+form.addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const data = Object.fromEntries(new FormData(form).entries());
+  data.guests = Number(data.guests);
+
+  message.textContent = 'Submitting your booking...';
+
+  try {
+    const response = await fetch(
+      SUPABASE_URL + '/rest/v1/mtta_bookings',
+      {
+        method: 'POST',
+        headers: {
+          'apikey': SUPABASE_KEY,
+          'Content-Type': 'application/json',
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify(data)
+      }
+    );
+
+    if (!response.ok) {
+      const error = await response.text();
+      throw new Error(error);
+    }
+
+    message.textContent =
+      'Thank you! Your booking request has been submitted successfully.';
+
+    form.reset();
+
+  } catch (error) {
+    console.error(error);
+    message.textContent =
+      'Booking failed. Please try again or contact us on WhatsApp.';
+  }
+});
+</script>

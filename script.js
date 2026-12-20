@@ -203,3 +203,22 @@ document.getElementById("heritageModal")?.addEventListener("click", event => {
 document.addEventListener("keydown", event => {
   if (event.key === "Escape") closeHeritage();
 });
+
+// MTTA TWO VIDEO SLIDESHOW
+const heroVideo = document.getElementById("heroVideo");
+
+const heroVideos = [
+  "assam-hero-logo-bright.mp4",
+  "assam-hero.mp4"
+];
+
+let videoIndex = 0;
+
+if (heroVideo) {
+  heroVideo.addEventListener("ended", function () {
+    videoIndex = (videoIndex + 1) % heroVideos.length;
+    heroVideo.src = heroVideos[videoIndex];
+    heroVideo.load();
+    heroVideo.play();
+  });
+}

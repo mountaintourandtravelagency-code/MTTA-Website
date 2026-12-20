@@ -629,9 +629,11 @@ section {
 }
 
 .heritage-bihu {
-  background-image: url('Living_Roots_Bridge.jpg');
+  background-image: url('./bihu.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
-
 .heritage-gamosa,
 .heritage-japi,
 .heritage-silk,

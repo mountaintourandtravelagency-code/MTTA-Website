@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Arunachal Pradesh | MTTA</title>
+<meta name="description" content="Explore Arunachal Pradesh with Mountain Tour and Travel Agency. Discover Tawang, Ziro, Mechuka, Dirang, Shergaon and more.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#091812;color:#fff;line-height:1.7}
+:root{--gold:#d4af62;--green:#10291e}
+a{text-decoration:none;color:inherit}
+header{padding:18px 7%;display:flex;align-items:center;justify-content:space-between;background:#07130e;border-bottom:1px solid #8b7040}
+.logo{display:flex;align-items:center;gap:12px;font-weight:bold;color:var(--gold)}
+.logo img{width:65px;height:65px;object-fit:contain}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:13px;color:#eee}
+nav a:hover{color:var(--gold)}
+.hero{min-height:570px;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,rgba(3,15,10,.95),rgba(3,15,10,.35)),url('Tawang-Arunachal-Pradesh1.webp') center/cover}
+.hero-content{max-width:720px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.1;margin:20px 0}
+.hero p{font-size:17px;color:#e3e8e3;max-width:650px}
+.btn{display:inline-block;background:var(--gold);color:#10170f;padding:13px 25px;margin-top:25px;font-weight:bold}
+.btn-outline{background:transparent;color:var(--gold);border:1px solid var(--gold);margin-left:10px}
+section{padding:75px 8%}
+.heading{text-align:center;max-width:750px;margin:0 auto 42px}
+.heading span{color:var(--gold);letter-spacing:3px;font-size:12px}
+.heading h2{font:40px Georgia,serif;margin:12px 0}
+.heading p{color:#c6d0c8}
+.intro{max-width:1000px;margin:auto;text-align:center;color:#d4ded6}
+.intro strong{color:var(--gold)}
+.region-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.region{background:linear-gradient(145deg,#183d2b,#0c2017);border:1px solid #76613b;padding:26px;min-height:230px;transition:.3s}
+.region:hover{transform:translateY(-5px);border-color:var(--gold)}
+.region small{color:var(--gold);letter-spacing:2px}
+.region h3{font:25px Georgia,serif;margin:12px 0}
+.region p{color:#d0d9d1;font-size:14px}
+.places{background:#0d2118}
+.place-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.place{background:#142d20;border:1px solid #445b43;padding:23px}
+.place h3{font:23px Georgia,serif;color:var(--gold);margin-bottom:8px}
+.place p{font-size:14px;color:#d1d9d2}
+.tag{font-size:10px;letter-spacing:2px;color:#bca16a}
+.note{max-width:1000px;margin:35px auto 0;padding:20px;border-left:3px solid var(--gold);background:#14281e;color:#dce4dd}
+.itinerary{max-width:850px;margin:auto}
+.day{padding:22px;border-bottom:1px solid #52644e}
+.day h3{color:var(--gold);font:23px Georgia,serif}
+.day p{color:#d3ddd4;margin-top:7px}
+.gallery{display:grid;grid-template-columns:2fr 1fr;gap:15px;max-width:1000px;margin:auto}
+.gallery img{width:100%;height:300px;object-fit:cover;border:1px solid #8a7040}
+.gallery img:last-child{height:300px}
+.cta{text-align:center;background:linear-gradient(120deg,#173b29,#091812)}
+.cta h2{font:40px Georgia,serif;margin-bottom:15px}
+.cta p{color:#d5ded6}
+footer{text-align:center;padding:28px;background:#050d09;color:#b8c2ba;font-size:13px}
+@media(max-width:800px){
+header{flex-direction:column;gap:15px}
+nav{justify-content:center;gap:13px}
+.region-grid,.place-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+section{padding:55px 6%}
+.hero{min-height:480px;padding:50px 7%}
+.region-grid,.place-grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr}
+.gallery img{height:220px}
+.btn-outline{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="index.html" class="logo">
+<img src="mtta-logo.png.jpeg" alt="MTTA Logo">
+<span>MTTA<br><small>Mountain Tour & Travel Agency</small></span>
+</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="#regions">Regions</a>
+<a href="#destinations">Destinations</a>
+<a href="#itinerary">Itinerary</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<div class="eyebrow">THE LAND OF THE DAWN-LIT MOUNTAINS</div>
+<h1>Discover<br>Arunachal Pradesh</h1>
+<p>Explore magnificent Himalayan landscapes, beautiful valleys, ancient monasteries, traditional villages, rivers and unforgettable cultural experiences across Northeast India.</p>
+<a class="btn" href="#destinations">EXPLORE DESTINATIONS</a>
+<a class="btn btn-outline" href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20explore%20Arunachal%20Pradesh." target="_blank">PLAN YOUR TRIP ↗</a>
+</div>
+</div>
+
+<section>
+<div class="heading">
+<span>WELCOME TO ARUNACHAL</span>
+<h2>A Journey Beyond Ordinary</h2>
+<p>Mountains, culture, adventure and nature.</p>
+</div>
+<div class="intro">
+<p>Arunachal Pradesh is one of India's most beautiful travel destinations. From the snow-covered mountains of <strong>Tawang</strong> to the peaceful valleys of <strong>Mechuka</strong>, from the cultural beauty of <strong>Ziro</strong> to the forests of <strong>Namdapha</strong>, every region offers a different experience. MTTA helps travellers discover these destinations through customised journeys, accommodation assistance and local travel arrangements.</p>
+</div>
+</section>
+
+<section id="regions" class="places">
+<div class="heading">
+<span>EXPLORE THE STATE</span>
+<h2>Discover Different Regions</h2>
+<p>Explore the diversity of Arunachal Pradesh.</p>
+</div>
+<div class="region-grid">
+<article class="region">
+<small>HIMALAYAN EXPERIENCE</small>
+<h3>Tawang Region</h3>
+<p>Tawang, Sela Pass, Bumla Pass, Madhuri Lake, Jaswant Garh and beautiful mountain landscapes.</p>
+</article>
+<article class="region">
+<small>WEST KAMENG</small>
+<h3>Dirang & Shergaon</h3>
+<p>Dirang Valley, Shergaon, Sangti Valley, Bomdila and Bhalukpong.</p>
+</article>
+<article class="region">
+<small>CULTURE & NATURE</small>
+<h3>Ziro Region</h3>
+<p>Ziro Valley, Apatani cultural heritage and Talley Valley surroundings.</p>
+</article>
+<article class="region">
+<small>HIDDEN HIMALAYAS</small>
+<h3>Mechuka Region</h3>
+<p>Scenic Mechuka Valley, mountain villages, rivers and monasteries.</p>
+</article>
+<article class="region">
+<small>DIBANG VALLEY</small>
+<h3>Roing & Anini</h3>
+<p>Roing, Mayudia Pass, Anini and spectacular mountain scenery.</p>
+</article>
+<article class="region">
+<small>EASTERN ARUNACHAL</small>
+<h3>Pasighat & Beyond</h3>
+<p>Pasighat, Tezu, Walong and Dong Valley, with river and mountain experiences.</p>
+</article>
+</div>
+</section>
+
+<section id="destinations">
+<div class="heading">
+<span>PLACES TO EXPLORE</span>
+<h2>Arunachal Pradesh Destinations</h2>
+<p>Discover memorable places across the state.</p>
+</div>
+<div class="place-grid">
+<article class="place"><div class="tag">WEST KAMENG</div><h3>Shergaon</h3><p>A peaceful mountain village known for traditional homes, orchards, local culture and scenic surroundings.</p></article>
+<article class="place"><div class="tag">WEST KAMENG</div><h3>Dirang</h3><p>Explore Dirang Valley, Dirang Dzong, Sangti Valley and the beautiful mountain environment.</p></article>
+<article class="place"><div class="tag">WEST KAMENG</div><h3>Bhalukpong</h3><p>Discover the Kameng River, forest scenery and a popular gateway into Arunachal Pradesh.</p></article>
+<article class="place"><div class="tag">TAWANG</div><h3>Bomdila</h3><p>Enjoy mountain views, monasteries, local markets and the peaceful atmosphere of the region.</p></article>
+<article class="place"><div class="tag">TAWANG</div><h3>Tawang</h3><p>Visit the famous Tawang Monastery, local markets, cultural attractions and Himalayan viewpoints.</p></article>
+<article class="place"><div class="tag">HIGH ALTITUDE</div><h3>Sela Pass</h3><p>A spectacular high-altitude mountain pass with beautiful snow scenery and Sela Lake.</p></article>
+<article class="place"><div class="tag">BORDER EXCURSION</div><h3>Bumla Pass</h3><p>A high-altitude border destination near Tawang. Special permits and local travel arrangements are required.</p></article>
+<article class="place"><div class="tag">TAWANG</div><h3>Madhuri Lake</h3><p>A scenic high-altitude lake surrounded by mountains and beautiful natural landscapes.</p></article>
+<article class="place"><div class="tag">LOWER SUBANSIRI</div><h3>Ziro Valley</h3><p>Discover the Apatani cultural landscape, traditional villages, green fields and valley scenery.</p></article>
+<article class="place"><div class="tag">WEST SIANG</div><h3>Mechuka</h3><p>Experience a beautiful remote valley with mountain views, rivers, villages and cultural heritage.</p></article>
+<article class="place"><div class="tag">LOWER DIBANG</div><h3>Roing</h3><p>Explore river landscapes, local culture and scenic routes towards the Dibang Valley.</p></article>
+<article class="place"><div class="tag">DIBANG VALLEY</div><h3>Mayudia</h3><p>A beautiful mountain destination near Roing, known for cool weather and panoramic views.</p></article>
+<article class="place"><div class="tag">DIBANG VALLEY</div><h3>Anini</h3><p>Discover remote mountain scenery, peaceful surroundings and the beauty of Dibang Valley.</p></article>
+<article class="place"><div class="tag">EAST SIANG</div><h3>Pasighat</h3><p>Enjoy the Siang River, scenic landscapes and a gateway to eastern Arunachal.</p></article>
+<article class="place"><div class="tag">CHANGALANG</div><h3>Namdapha National Park</h3><p>Discover rich biodiversity, forest landscapes and nature experiences in a protected area.</p></article>
+<article class="place"><div class="tag">ANJAW</div><h3>Walong & Dong</h3><p>Explore remote eastern Himalayan landscapes and remarkable mountain surroundings.</p></article>
+</div>
+<div class="note"><strong>Travel Advisory:</strong> Some destinations require Inner Line Permit (ILP), special permissions or local administrative approval. Bumla Pass visits are subject to applicable permits, security instructions, road conditions and weather. Travel access may change.</div>
+</section>
+
+<section id="itinerary" class="places">
+<div class="heading">
+<span>TRIP INSPIRATION</span>
+<h2>Suggested 7 Days / 6 Nights</h2>
+<p>Example itinerary for the Tawang circuit. Customisable according to travel dates and road conditions.</p>
+</div>
+<div class="itinerary">
+<div class="day"><h3>Day 01 – Guwahati to Bhalukpong</h3><p>Travel towards Bhalukpong and enjoy the scenic route along the Kameng River.</p></div>
+<div class="day"><h3>Day 02 – Bhalukpong to Dirang</h3><p>Explore the mountain route and enjoy the surroundings of Dirang Valley.</p></div>
+<div class="day"><h3>Day 03 – Dirang to Tawang</h3><p>Travel via Sela Pass and visit suitable viewpoints along the route.</p></div>
+<div class="day"><h3>Day 04 – Tawang Sightseeing</h3><p>Explore Tawang Monastery, local attractions and nearby viewpoints.</p></div>
+<div class="day"><h3>Day 05 – Bumla Pass Excursion</h3><p>Optional excursion subject to permits, weather, road conditions and local approval.</p></div>
+<div class="day"><h3>Day 06 – Tawang to Bomdila</h3><p>Return journey through the Himalayan mountain route.</p></div>
+<div class="day"><h3>Day 07 – Bomdila to Guwahati</h3><p>Continue towards Guwahati and conclude the journey.</p></div>
+</div>
+</section>
+
+<section>
+<div class="heading">
+<span>TRAVEL MEMORIES</span>
+<h2>Explore the Himalayan Beauty</h2>
+<p>Discover the landscapes of Arunachal Pradesh.</p>
+</div>
+<div class="gallery">
+<img src="Tawang-Arunachal-Pradesh1.webp" alt="Arunachal Pradesh mountain landscape">
+<img src="ASSAM.jpg" alt="Northeast India landscape">
+</div>
+</section>
+
+<section class="cta" id="contact">
+<div class="eyebrow">YOUR JOURNEY, OUR PASSION</div>
+<h2>Plan Your Arunachal Journey</h2>
+<p>Contact Mountain Tour & Travel Agency for customised tour planning, hotel assistance, transport and travel enquiries.</p>
+<a class="btn" href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20plan%20an%20Arunachal%20Pradesh%20tour." target="_blank">ENQUIRE ON WHATSAPP ↗</a>
+</section>
+
+<footer>
+<p><strong>Mountain Tour & Travel Agency (MTTA)</strong></p>
+<p>Three Brothers, One Dream – One Journey</p>
+<p>Charaideo, Assam, India</p>
+<p>WhatsApp: +91 60023 89420</p>
+<p>© 2026 MTTA. All Rights Reserved.</p>
+<a href="index.html">← Back to Home</a>
+</footer>
+
+</body>
+</html>

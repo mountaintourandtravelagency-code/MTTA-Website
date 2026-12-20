@@ -4,1350 +4,926 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Arunachal Pradesh with Mountain Tour and Travel Agency. Discover Tawang, Ziro, Mechuka, Bomdila, monasteries, mountains and beautiful valleys.">
+<meta name="theme-color" content="#10251c">
+<title>Arunachal Pradesh | Mountain Tour & Travel Agency</title>
 
-<title>Explore Arunachal Pradesh | MTTA</title>
-<meta name="description" content="Explore Arunachal Pradesh with MTTA. Discover tourist places, Buddhist monasteries, rivers, lakes, waterfalls, wildlife, culture and heritage.">
-/* AUTOMATIC DESTINATION PHOTO GALLERY */
-.place,
-.card{
-  overflow:hidden;
-  border-radius:10px;
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --green:#10251c;
+  --green2:#1b3829;
+  --gold:#d4af62;
+  --cream:#f5f1e7;
+  --white:#ffffff;
+  --text:#26372d;
 }
 
-.place .destination-photo,
-.card .destination-photo{
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:#f7f6f1;
+  color:var(--text);
+  line-height:1.7;
+}
+
+a { text-decoration:none; }
+
+header {
+  background:var(--green);
+  color:white;
+  padding:14px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(212,175,98,.4);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.brand img {
+  width:58px;
+  height:58px;
+  object-fit:contain;
+  border-radius:50%;
+  background:white;
+}
+
+.brand h2 {
+  font-family:'Playfair Display',serif;
+  color:var(--gold);
+  font-size:19px;
+}
+
+.brand small {
   display:block;
-  width:calc(100% + 40px);
-  max-width:none;
+  color:#eee;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+nav {
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+}
+
+nav a {
+  color:white;
+  font-size:13px;
+  font-weight:600;
+}
+
+nav a:hover { color:var(--gold); }
+
+.hero {
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:80px 20px;
+  color:white;
+  background:
+    linear-gradient(rgba(5,20,13,.55),rgba(5,20,13,.75)),
+    url('Tawang-Arunachal-Pradesh1.webp') center/cover no-repeat;
+}
+
+.hero-content { max-width:850px; }
+
+.hero .eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:13px;
+  font-weight:700;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,7vw,76px);
+  line-height:1.15;
+  margin:18px 0;
+}
+
+.hero p {
+  font-size:17px;
+  max-width:680px;
+  margin:0 auto 28px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:#17251b;
+  padding:13px 25px;
+  border-radius:4px;
+  font-weight:700;
+  margin:6px;
+}
+
+.btn-outline {
+  border:1px solid var(--gold);
+  color:white;
+  padding:12px 24px;
+  border-radius:4px;
+  display:inline-block;
+  margin:6px;
+}
+
+.btn:hover,.btn-outline:hover { opacity:.85; }
+
+.intro {
+  max-width:1100px;
+  margin:auto;
+  padding:65px 22px;
+  text-align:center;
+}
+
+.intro h2,.section-heading {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  font-size:clamp(28px,4vw,42px);
+  margin-bottom:16px;
+}
+
+.intro p {
+  max-width:850px;
+  margin:auto;
+  color:#58645c;
+}
+
+.section {
+  padding:65px 6%;
+}
+
+.section.dark {
+  background:var(--green);
+  color:white;
+}
+
+.section.dark .section-heading { color:var(--gold); }
+
+.section-subtitle {
+  text-align:center;
+  max-width:750px;
+  margin:0 auto 35px;
+  color:#68736a;
+}
+
+.dark .section-subtitle { color:#d5ddd6; }
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:24px;
+  max-width:1250px;
+  margin:auto;
+}
+
+.place,.card {
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 22px rgba(0,0,0,.08);
+  transition:transform .25s ease;
+}
+
+.place:hover,.card:hover { transform:translateY(-5px); }
+
+.place-content,.card-content { padding:20px; }
+
+.place h3,.card h3 {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  font-size:21px;
+  margin-bottom:8px;
+}
+
+.place p,.card p {
+  font-size:14px;
+  color:#637066;
+}
+
+.destination-photo {
+  display:block;
+  width:100%;
   height:210px;
-  margin:-20px -20px 18px;
   object-fit:cover;
-  background:#20382b;
+  background:#dce4dc;
 }
 
-.card .destination-photo{
-  width:calc(100% + 48px);
-  margin:-24px -24px 18px;
-}
-
-.photo-credit{
+.photo-credit {
   display:block;
   font-size:10px;
-  color:#c5b27e;
-  margin-top:8px;
+  margin-top:10px;
+  color:#788278;
 }
 
-.photo-credit a{
-  text-decoration:underline;
-  color:#d4af62;
-}
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
+.photo-credit a { color:#527b5c; }
 
-:root{
---gold:#d4af62;
---green:#10291e;
---dark:#091812;
---light:#d5ded6;
+.feature-list {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+  max-width:1150px;
+  margin:30px auto 0;
 }
 
-html{scroll-behavior:smooth}
-
-body{
-font-family:Arial,sans-serif;
-background:var(--dark);
-color:#fff;
-line-height:1.7;
+.feature {
+  border:1px solid rgba(212,175,98,.35);
+  border-radius:8px;
+  padding:22px;
+  background:rgba(255,255,255,.05);
 }
 
-a{text-decoration:none;color:inherit}
-
-header{
-padding:16px 6%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-background:#07130e;
-border-bottom:1px solid #8b7040;
-position:sticky;
-top:0;
-z-index:100;
+.feature h3 {
+  color:var(--gold);
+  font-family:'Playfair Display',serif;
+  margin-bottom:8px;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:12px;
-font-weight:bold;
-color:var(--gold);
+.feature p {
+  font-size:14px;
+  color:#e1e7e1;
 }
 
-.logo img{
-width:58px;
-height:58px;
-object-fit:contain;
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+  max-width:1200px;
+  margin:auto;
 }
 
-nav{
-display:flex;
-gap:18px;
-flex-wrap:wrap;
+.gallery img {
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:8px;
 }
 
-nav a{
-font-size:12px;
-color:#eee;
+.notice {
+  max-width:1050px;
+  margin:25px auto 0;
+  background:#fff8e8;
+  border-left:4px solid var(--gold);
+  padding:22px;
+  border-radius:5px;
 }
 
-nav a:hover{color:var(--gold)}
-
-.hero{
-min-height:590px;
-display:flex;
-align-items:center;
-padding:75px 8%;
-background:
-linear-gradient(90deg,rgba(3,15,10,.95),rgba(3,15,10,.35)),
-url('Tawang-Arunachal-Pradesh1.webp') center/cover;
+.contact {
+  text-align:center;
+  padding:70px 20px;
+  background:#e9eee8;
 }
 
-.hero-content{max-width:760px}
-
-.eyebrow{
-color:var(--gold);
-letter-spacing:4px;
-font-size:12px;
+.contact h2 {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  font-size:36px;
+  margin-bottom:15px;
 }
 
-h1{
-font-family:Georgia,serif;
-font-size:clamp(42px,7vw,78px);
-line-height:1.1;
-margin:20px 0;
+footer {
+  background:#09180f;
+  color:#dce4dc;
+  text-align:center;
+  padding:35px 20px;
 }
 
-.hero p{
-font-size:17px;
-color:#e3e8e3;
-max-width:680px;
+footer strong { color:var(--gold); }
+
+footer p { font-size:13px; margin:7px; }
+
+.whatsapp-float {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:2000;
+  background:#25D366;
+  color:white;
+  padding:13px 19px;
+  border-radius:40px;
+  font-weight:700;
+  box-shadow:0 4px 15px rgba(0,0,0,.25);
 }
 
-.btn{
-display:inline-block;
-background:var(--gold);
-color:#10170f;
-padding:13px 25px;
-margin-top:25px;
-font-weight:bold;
-}
-
-.btn-outline{
-background:transparent;
-color:var(--gold);
-border:1px solid var(--gold);
-margin-left:10px;
-}
-
-section{padding:75px 7%}
-
-.section-dark{background:#0d2118}
-
-.heading{
-text-align:center;
-max-width:850px;
-margin:0 auto 42px;
-}
-
-.heading span{
-color:var(--gold);
-letter-spacing:3px;
-font-size:12px;
-}
-
-.heading h2{
-font:clamp(30px,4vw,43px) Georgia,serif;
-margin:12px 0;
-}
-
-.heading p{color:#c6d0c8}
-
-.intro{
-max-width:1050px;
-margin:auto;
-text-align:center;
-color:var(--light);
-}
-
-.intro strong{color:var(--gold)}
-
-.card-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px;
-}
-
-.card{
-background:linear-gradient(145deg,#183d2b,#0c2017);
-border:1px solid #76613b;
-padding:24px;
-min-height:190px;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-5px);
-border-color:var(--gold);
-}
-
-.card small{
-color:var(--gold);
-letter-spacing:2px;
-font-size:10px;
-}
-
-.card h3{
-font:24px Georgia,serif;
-color:var(--gold);
-margin:10px 0;
-}
-
-.card p{
-color:#d0d9d1;
-font-size:14px;
-}
-
-.place-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:16px;
-}
-
-.place{
-background:#142d20;
-border:1px solid #445b43;
-padding:20px;
-}
-
-.place h3{
-font:22px Georgia,serif;
-color:var(--gold);
-margin:7px 0;
-}
-
-.place p{
-font-size:13px;
-color:#d1d9d2;
-}
-
-.tag{
-font-size:10px;
-letter-spacing:2px;
-color:#bca16a;
-}
-
-.note{
-max-width:1050px;
-margin:30px auto 0;
-padding:20px;
-border-left:3px solid var(--gold);
-background:#14281e;
-color:#dce4dd;
-}
-
-.circuit{
-padding:23px;
-background:#142d20;
-border-left:3px solid var(--gold);
-margin-bottom:14px;
-}
-
-.circuit h3{
-font:22px Georgia,serif;
-color:var(--gold);
-margin-bottom:6px;
-}
-
-.circuit p{
-font-size:14px;
-color:#d5ded6;
-}
-
-.gallery{
-display:grid;
-grid-template-columns:2fr 1fr;
-gap:15px;
-max-width:1100px;
-margin:auto;
-}
-
-.gallery img{
-width:100%;
-height:320px;
-object-fit:cover;
-border:1px solid #8a7040;
-}
-
-.cta{
-text-align:center;
-background:linear-gradient(120deg,#173b29,#091812);
-}
-
-.cta h2{
-font:40px Georgia,serif;
-margin:12px 0;
-}
-
-.cta p{color:#d5ded6}
-
-footer{
-text-align:center;
-padding:30px;
-background:#050d09;
-color:#b8c2ba;
-font-size:13px;
-}
-
-footer a{color:var(--gold)}
-
-@media(max-width:900px){
-.card-grid,.place-grid{grid-template-columns:repeat(2,1fr)}
-header{flex-direction:column;gap:12px}
-nav{justify-content:center}
-}
-
-@media(max-width:550px){
-section{padding:55px 6%}
-.card-grid,.place-grid{grid-template-columns:1fr}
-.hero{min-height:500px;padding:50px 7%}
-.gallery{grid-template-columns:1fr}
-.gallery img{height:230px}
-.btn-outline{margin-left:0}
-nav{gap:12px}
+@media(max-width:700px) {
+  header { justify-content:center; }
+  nav { justify-content:center; gap:12px; }
+  nav a { font-size:11px; }
+  .hero { min-height:480px; }
+  .section { padding:48px 5%; }
 }
 </style>
 </head>
-<script>
-const photoNames = [
-"Tawang Arunachal Pradesh",
-"Sela Pass Arunachal Pradesh",
-"Bumla Pass Tawang",
-"Madhuri Lake Arunachal Pradesh",
-"PTSO Lake Tawang",
-"Nuranang Waterfall",
-"Dirang Arunachal Pradesh",
-"Sangti Valley Arunachal Pradesh",
-"Bomdila Monastery",
-"Mandala Top Arunachal Pradesh",
-"Ziro Valley Arunachal Pradesh",
-"Hong Village Ziro",
-"Talley Valley Arunachal Pradesh",
-"Mechuka Arunachal Pradesh",
-"Samten Yongcha Monastery",
-"Pasighat Siang River",
-"Roing Arunachal Pradesh",
-"Mayudia Pass Arunachal Pradesh",
-"Anini Dibang Valley",
-"Mehao Lake Arunachal Pradesh",
-"Tezu Arunachal Pradesh",
-"Parshuram Kund Arunachal Pradesh",
-"Walong Arunachal Pradesh",
-"Dong Valley Arunachal Pradesh",
-"Kibithoo Arunachal Pradesh",
-"Namdapha National Park",
-"Golden Pagoda Namsai",
-"Itanagar Ganga Lake",
-"Ita Fort Arunachal Pradesh",
-"Pakke Tiger Reserve Arunachal Pradesh",
-"Eaglenest Wildlife Sanctuary"
-];
 
-function addDestinationPhotos(){
-  const cards = document.querySelectorAll(".place, .card");
-
-  cards.forEach((card, index) => {
-    if(card.querySelector(".destination-photo")) return;
-
-    const heading = card.querySelector("h3");
-    if(!heading) return;
-
-    const placeName = heading.textContent.trim();
-    const searchName = photoNames.find(name =>
-      name.toLowerCase().includes(placeName.toLowerCase())
-    ) || placeName + " Arunachal Pradesh";
-
-    const image = document.createElement("img");
-    image.className = "destination-photo";
-    image.alt = placeName + " Arunachal Pradesh";
-    image.loading = "lazy";
-
-    const query = encodeURIComponent(searchName);
-    image.src = "https://commons.wikimedia.org/w/index.php?search=" +
-      query + "&title=Special:MediaSearch&type=image";
-
-    image.onerror = function(){
-      this.style.display = "none";
-    };
-
-    card.insertBefore(image, card.firstChild);
-
-    const credit = document.createElement("small");
-    credit.className = "photo-credit";
-    credit.innerHTML =
-      'Find photos: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=' +
-      query + '">Wikimedia Commons</a>';
-
-    card.appendChild(credit);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", addDestinationPhotos);
-</script>
 <body>
 
 <header>
-<a href="index.html" class="logo">
-<img src="mtta-logo.png.jpeg" alt="MTTA Logo">
-<span>MTTA<br><small>Mountain Tour & Travel Agency</small></span>
-</a>
+  <div class="brand">
+    <img src="mtta-logo.png.jpeg" alt="MTTA Logo">
+    <div>
+      <h2>MTTA</h2>
+      <small>MOUNTAIN TOUR & TRAVEL AGENCY</small>
+    </div>
+  </div>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="#regions">Regions</a>
-<a href="#destinations">Places</a>
-<a href="#monasteries">Monasteries</a>
-<a href="#rivers">Rivers & Lakes</a>
-<a href="#nature">Nature</a>
-<a href="#circuits">Tour Circuits</a>
-<a href="#contact">Contact</a>
-</nav>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#monasteries">Monasteries</a>
+    <a href="#nature">Nature</a>
+    <a href="#circuits">Circuits</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<!-- HERO -->
-
-<div class="hero">
-<div class="hero-content">
-<div class="eyebrow">THE LAND OF THE DAWN-LIT MOUNTAINS</div>
-
-<h1>Discover<br>Arunachal Pradesh</h1>
-
-<p>
-Explore the extraordinary beauty of Arunachal Pradesh.
-From Himalayan mountains and ancient Buddhist monasteries
-to magnificent rivers, waterfalls, lakes, forests and
-traditional tribal villages.
-</p>
-
-<a class="btn" href="#destinations">EXPLORE DESTINATIONS</a>
-
-<a class="btn btn-outline"
-href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20explore%20Arunachal%20Pradesh."
-target="_blank">
-PLAN YOUR TRIP ↗
-</a>
-</div>
-</div>
-
-<!-- INTRODUCTION -->
-
-<section>
-<div class="heading">
-<span>WELCOME TO ARUNACHAL</span>
-<h2>A Land of Mountains, Rivers & Culture</h2>
-<p>Nature, spirituality, adventure and indigenous heritage.</p>
-</div>
-
-<div class="intro">
-<p>
-Arunachal Pradesh is one of India's most remarkable
-travel destinations. Known as the Land of the Dawn-lit
-Mountains, the state offers Himalayan landscapes,
-ancient Buddhist heritage, beautiful valleys, spectacular
-waterfalls, wildlife sanctuaries and unique indigenous
-cultures.
-
-From <strong>Tawang</strong> and <strong>Ziro</strong>
-to <strong>Mechuka</strong>, <strong>Roing</strong>,
-<strong>Anini</strong>, <strong>Pasighat</strong> and
-<strong>Namsai</strong>, every region has its own
-identity and travel experience.
-
-Mountain Tour & Travel Agency helps travellers explore
-these destinations through customised tour planning,
-transport arrangements, accommodation assistance and
-travel enquiries.
-</p>
-</div>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">DISCOVER THE LAND OF THE DAWN-LIT MOUNTAINS</div>
+    <h1>Explore Arunachal Pradesh</h1>
+    <p>
+      Discover magnificent mountains, peaceful monasteries,
+      breathtaking valleys, rivers and unforgettable Himalayan journeys.
+    </p>
+    <a class="btn" href="#destinations">Explore Destinations</a>
+    <a class="btn-outline" href="https://wa.me/916002389420" target="_blank">Plan Your Journey</a>
+  </div>
 </section>
 
-<!-- REGIONS -->
-
-<section id="regions" class="section-dark">
-<div class="heading">
-<span>EXPLORE THE STATE</span>
-<h2>Major Regions of Arunachal Pradesh</h2>
-<p>Explore different geographical and cultural regions.</p>
-</div>
-
-<div class="card-grid">
-
-<article class="card">
-<small>WESTERN HIMALAYAS</small>
-<h3>Tawang Region</h3>
-<p>Tawang, Sela Pass, Bumla Pass, Madhuri Lake, PTSO Lake, Nuranang Falls and Gorichen Peak.</p>
-</article>
-
-<article class="card">
-<small>WEST KAMENG</small>
-<h3>Dirang & Bomdila</h3>
-<p>Dirang, Shergaon, Sangti Valley, Bomdila, Bhalukpong, Rupa and Mandala Top.</p>
-</article>
-
-<article class="card">
-<small>LOWER SUBANSIRI</small>
-<h3>Ziro Region</h3>
-<p>Ziro Valley, Hong Village, Hari Village, Hija Village, Apatani cultural landscape and Talley Valley.</p>
-</article>
-
-<article class="card">
-<small>WEST SIANG</small>
-<h3>Aalo & Mechuka</h3>
-<p>Aalo, Mechuka, Yarlung Valley, Samten Yongcha Monastery and scenic mountain villages.</p>
-</article>
-
-<article class="card">
-<small>DIBANG VALLEY</small>
-<h3>Roing & Anini</h3>
-<p>Roing, Mayudia, Mehao Lake, Sally Lake, Anini and Dibang Valley.</p>
-</article>
-
-<article class="card">
-<small>EAST SIANG</small>
-<h3>Pasighat & Siang</h3>
-<p>Pasighat, Mebo, Raneghat, Daying Ering Wildlife Sanctuary and Siang River.</p>
-</article>
-
-<article class="card">
-<small>LOHIT REGION</small>
-<h3>Tezu & Wakro</h3>
-<p>Tezu, Wakro, Parashuram Kund, Glow Lake and Lohit Valley.</p>
-</article>
-
-<article class="card">
-<small>ANJAW DISTRICT</small>
-<h3>Walong & Kibithoo</h3>
-<p>Walong, Dong Valley, Kibithoo, Hayuliang and eastern Himalayan landscapes.</p>
-</article>
-
-<article class="card">
-<small>CHANGALANG</small>
-<h3>Miao & Namdapha</h3>
-<p>Miao, Deban, Namdapha National Park, Vijoynagar and Pangsau Pass region.</p>
-</article>
-
-<article class="card">
-<small>CAPITAL REGION</small>
-<h3>Itanagar & Naharlagun</h3>
-<p>Itanagar, Ganga Lake, Ita Fort, Jawaharlal Nehru Museum and nearby cultural attractions.</p>
-</article>
-
-<article class="card">
-<small>EAST KAMENG</small>
-<h3>Seppa & Pakke</h3>
-<p>Seppa, Pakke Tiger Reserve, Pakhui forests and river landscapes.</p>
-</article>
-
-<article class="card">
-<small>UPPER SIANG</small>
-<h3>Yingkiong & Tuting</h3>
-<p>Yingkiong, Jengging, Tuting, Siang River valleys and remote mountain villages.</p>
-</article>
-
-</div>
+<section class="intro" id="about">
+  <h2>Welcome to Arunachal Pradesh</h2>
+  <p>
+    Arunachal Pradesh is a spectacular destination in Northeast India,
+    known for its Himalayan landscapes, rich tribal heritage,
+    Buddhist monasteries, beautiful valleys, rivers and diverse wildlife.
+    From the snow-covered mountains of Tawang to the green landscapes
+    of Ziro and the remote beauty of Mechuka, every journey offers
+    a unique experience.
+  </p>
 </section>
 
-<!-- TOURIST PLACES -->
+<section class="section dark">
+  <h2 class="section-heading" style="text-align:center">Discover the Beauty</h2>
+  <p class="section-subtitle">
+    Mountains, culture, adventure and unforgettable experiences.
+  </p>
 
-<section id="destinations">
-<div class="heading">
-<span>PLACES TO EXPLORE</span>
-<h2>Major Tourist Places of Arunachal Pradesh</h2>
-<p>Discover towns, valleys, mountain passes, villages and heritage locations.</p>
-</div>
-
-<div class="place-grid">
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Tawang</h3>
-<p>Famous for Himalayan scenery, Buddhist heritage, monasteries and mountain culture.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Sela Pass</h3>
-<p>A spectacular high-altitude mountain pass with beautiful views and Sela Lake.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Bumla Pass</h3>
-<p>A high-altitude border destination requiring special permission and authorised arrangements.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Madhuri Lake</h3>
-<p>Also known as Sungester Lake, surrounded by dramatic mountain scenery.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>PTSO Lake</h3>
-<p>A beautiful high-altitude lake near Tawang with a peaceful mountain setting.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Jaswant Garh</h3>
-<p>A historic war memorial located on the mountain road towards Tawang.</p>
-</article>
-
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Nuranang Waterfall</h3>
-<p>A spectacular waterfall near Jang, also known as Jang Falls.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Dirang</h3>
-<p>Explore Dirang Valley, traditional settlements, orchards and mountain landscapes.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Shergaon</h3>
-<p>A peaceful village known for orchards, traditional homes and local culture.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Sangti Valley</h3>
-<p>A beautiful valley known for river scenery, green landscapes and birdlife.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Bomdila</h3>
-<p>Discover monasteries, mountain viewpoints, local markets and Himalayan views.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Mandala Top</h3>
-<p>A scenic mountain viewpoint known for its 108 Buddhist stupas.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Bhalukpong</h3>
-<p>A popular gateway to Arunachal Pradesh along the Kameng River.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOWER SUBANSIRI</div>
-<h3>Ziro Valley</h3>
-<p>Famous for Apatani culture, paddy fields, pine hills and traditional villages.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOWER SUBANSIRI</div>
-<h3>Hong Village</h3>
-<p>Explore traditional Apatani village life and cultural heritage.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOWER SUBANSIRI</div>
-<h3>Talley Valley</h3>
-<p>A forest and wildlife destination with rich biodiversity and trekking opportunities.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST SIANG</div>
-<h3>Aalo</h3>
-<p>A scenic town surrounded by hills, rivers and Galo cultural landscapes.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST SIANG</div>
-<h3>Mechuka</h3>
-<p>A beautiful remote valley with mountain views, rivers, villages and Buddhist heritage.</p>
-</article>
-
-<article class="place">
-<div class="tag">EAST SIANG</div>
-<h3>Pasighat</h3>
-<p>One of the oldest towns in Arunachal Pradesh, located near the Siang River.</p>
-</article>
-
-<article class="place">
-<div class="tag">UPPER SIANG</div>
-<h3>Tuting</h3>
-<p>A remote mountain town with dramatic landscapes and Siang River scenery.</p>
-</article>
-
-<article class="place">
-<div class="tag">DIBANG VALLEY</div>
-<h3>Roing</h3>
-<p>Discover lakes, forests, local culture and scenic routes towards Anini.</p>
-</article>
-
-<article class="place">
-<div class="tag">DIBANG VALLEY</div>
-<h3>Mayudia Pass</h3>
-<p>A mountain destination near Roing with cool weather and panoramic views.</p>
-</article>
-
-<article class="place">
-<div class="tag">DIBANG VALLEY</div>
-<h3>Anini</h3>
-<p>Explore remote Himalayan landscapes and the beauty of Dibang Valley.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOHIT</div>
-<h3>Tezu</h3>
-<p>A town known for Lohit Valley landscapes and access to regional attractions.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOHIT</div>
-<h3>Parashuram Kund</h3>
-<p>An important Hindu pilgrimage destination on the Lohit River.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOHIT</div>
-<h3>Wakro</h3>
-<p>A scenic area known for natural beauty and access to Glow Lake.</p>
-</article>
-
-<article class="place">
-<div class="tag">ANJAW</div>
-<h3>Walong</h3>
-<p>A remote eastern Himalayan destination with historical significance and mountain scenery.</p>
-</article>
-
-<article class="place">
-<div class="tag">ANJAW</div>
-<h3>Dong Valley</h3>
-<p>Known for its sunrise landscapes and eastern Himalayan setting.</p>
-</article>
-
-<article class="place">
-<div class="tag">ANJAW</div>
-<h3>Kibithoo</h3>
-<p>A remote border-region destination in eastern Arunachal Pradesh.</p>
-</article>
-
-<article class="place">
-<div class="tag">CHANGALANG</div>
-<h3>Miao</h3>
-<p>A gateway town for Namdapha and surrounding forest destinations.</p>
-</article>
-
-<article class="place">
-<div class="tag">CHANGALANG</div>
-<h3>Pangsau Pass</h3>
-<p>A historic mountain pass near the India-Myanmar border region.</p>
-</article>
-
-<article class="place">
-<div class="tag">CAPITAL REGION</div>
-<h3>Itanagar</h3>
-<p>Explore the capital city, historic sites, museums and cultural attractions.</p>
-</article>
-
-<article class="place">
-<div class="tag">CAPITAL REGION</div>
-<h3>Ganga Lake</h3>
-<p>Also known as Gyakar Sinyi, a beautiful natural lake near Itanagar.</p>
-</article>
-
-<article class="place">
-<div class="tag">EAST KAMENG</div>
-<h3>Seppa</h3>
-<p>A town surrounded by rivers, forests and traditional cultural landscapes.</p>
-</article>
-
-<article class="place">
-<div class="tag">EAST KAMENG</div>
-<h3>Pakke Region</h3>
-<p>Known for forests, birdlife, wildlife conservation and nature tourism.</p>
-</article>
-
-<article class="place">
-<div class="tag">LOWER DIBANG</div>
-<h3>Mehao Lake</h3>
-<p>A scenic natural lake surrounded by forested hills near Roing.</p>
-</article>
-
-</div>
+  <div class="feature-list">
+    <div class="feature">
+      <h3>Himalayan Mountains</h3>
+      <p>Experience breathtaking mountain landscapes and scenic Himalayan routes.</p>
+    </div>
+    <div class="feature">
+      <h3>Rich Tribal Culture</h3>
+      <p>Discover the traditions, festivals, crafts and hospitality of local communities.</p>
+    </div>
+    <div class="feature">
+      <h3>Monastery Experiences</h3>
+      <p>Explore peaceful Buddhist monasteries and spiritual heritage.</p>
+    </div>
+    <div class="feature">
+      <h3>Nature & Adventure</h3>
+      <p>Enjoy rivers, valleys, waterfalls, wildlife and outdoor experiences.</p>
+    </div>
+  </div>
 </section>
 
-<!-- BUDDHIST MONASTERIES -->
+<section class="section" id="destinations">
+  <h2 class="section-heading" style="text-align:center">Top Destinations</h2>
+  <p class="section-subtitle">
+    Explore the most beautiful destinations of Arunachal Pradesh.
+  </p>
 
-<section id="monasteries" class="section-dark">
-<div class="heading">
-<span>SPIRITUAL & CULTURAL HERITAGE</span>
-<h2>Buddhist Monasteries & Sacred Places</h2>
-<p>Discover the spiritual heritage of Himalayan Arunachal Pradesh.</p>
-</div>
+  <div class="grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Tawang</h3>
+        <p>Famous for its magnificent monastery, mountain scenery, Sela Pass and Himalayan culture.</p>
+      </div>
+    </article>
 
-<div class="place-grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Bomdila</h3>
+        <p>A beautiful hill destination known for mountain views, monasteries and local culture.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Tawang Monastery</h3>
-<p>One of India's most important Buddhist monasteries, associated with the Gelug school of Tibetan Buddhism.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Dirang</h3>
+        <p>A peaceful valley with rivers, orchards, traditional villages and mountain landscapes.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Urgelling Monastery</h3>
-<p>A historic monastery traditionally associated with the birthplace of the Sixth Dalai Lama.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Ziro Valley</h3>
+        <p>Known for its green landscapes, Apatani culture, villages and music festivals.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Thupsung Dhargye Ling</h3>
-<p>A Buddhist learning and spiritual centre in the Tawang region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Mechuka</h3>
+        <p>A remote Himalayan valley with beautiful rivers, wooden bridges and mountain views.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Gorsam Chorten</h3>
-<p>A significant Buddhist stupa near Zemithang, visited by pilgrims and travellers.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Itanagar</h3>
+        <p>The capital city, offering cultural attractions, historical sites and local markets.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Bomdila Monastery</h3>
-<p>A prominent Buddhist monastery and spiritual attraction in Bomdila.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Roing</h3>
+        <p>Explore the Dibang Valley region, lakes, forests and scenic landscapes.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>Thub-Chog Gatsel Ling</h3>
-<p>A Buddhist monastery in the Dirang region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Anini</h3>
+        <p>A remote mountain destination surrounded by spectacular landscapes and nature.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">WEST SIANG</div>
-<h3>Samten Yongcha Monastery</h3>
-<p>An ancient Buddhist monastery located in the Mechuka region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Pasighat</h3>
+        <p>Discover the Siang River, green hills and cultural experiences in East Siang.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">WEST SIANG</div>
-<h3>Mechuka Monastery</h3>
-<p>A historic spiritual site overlooking the beautiful Mechuka Valley.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Along (Aalo)</h3>
+        <p>A scenic destination known for river valleys, suspension bridges and local culture.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">TAWANG</div>
-<h3>Giant Buddha Statue</h3>
-<p>A prominent Buddhist landmark overlooking Tawang town.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Khonsa</h3>
+        <p>Explore the beautiful landscapes and cultural heritage of the Tirap region.</p>
+      </div>
+    </article>
 
-<article class="place">
-<div class="tag">NAMSAI</div>
-<h3>Golden Pagoda</h3>
-<p>A beautiful Buddhist temple complex at Tengapani, associated with Tai-Khamti Buddhist culture.</p>
-</article>
-
-<article class="place">
-<div class="tag">NAMSAI</div>
-<h3>Chongkham Buddhist Heritage</h3>
-<p>Explore the Buddhist traditions and cultural heritage of the Tai-Khamti community.</p>
-</article>
-
-<article class="place">
-<div class="tag">WEST KAMENG</div>
-<h3>108 Stupas of Mandala</h3>
-<p>A remarkable collection of Buddhist stupas in a scenic mountain setting.</p>
-</article>
-
-</div>
+    <article class="place">
+      <div class="place-content">
+        <h3>Changlang</h3>
+        <p>A destination featuring forests, hills, local communities and natural beauty.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- RIVERS AND LAKES -->
+<section class="section dark" id="monasteries">
+  <h2 class="section-heading" style="text-align:center">Monasteries & Heritage</h2>
+  <p class="section-subtitle">
+    Discover the spiritual and cultural heritage of Arunachal Pradesh.
+  </p>
 
-<section id="rivers">
-<div class="heading">
-<span>WATERWAYS & NATURAL BEAUTY</span>
-<h2>Major Rivers of Arunachal Pradesh</h2>
-<p>Discover the magnificent river valleys of the Eastern Himalayas.</p>
-</div>
+  <div class="grid">
+    <article class="card">
+      <div class="card-content">
+        <h3>Tawang Monastery</h3>
+        <p>One of the most important Buddhist monasteries in India, overlooking the beautiful Tawang region.</p>
+      </div>
+    </article>
 
-<div class="card-grid">
+    <article class="card">
+      <div class="card-content">
+        <h3>Urgelling Monastery</h3>
+        <p>A historic monastery associated with the birthplace of the Sixth Dalai Lama.</p>
+      </div>
+    </article>
 
-<article class="card">
-<small>WESTERN RIVER VALLEY</small>
-<h3>Kameng River</h3>
-<p>A major river flowing through the West Kameng region, known for scenic landscapes and river-based activities.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Gorsam Chorten</h3>
+        <p>A sacred Buddhist monument in the Zemithang region.</p>
+      </div>
+    </article>
 
-<article class="card">
-<small>CENTRAL ARUNACHAL</small>
-<h3>Subansiri River</h3>
-<p>A major Himalayan river flowing through the Subansiri region and adjoining landscapes.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Bomdila Monastery</h3>
+        <p>A peaceful Buddhist centre offering cultural and spiritual experiences.</p>
+      </div>
+    </article>
 
-<article class="card">
-<small>SIANG VALLEY</small>
-<h3>Siang River</h3>
-<p>A spectacular river flowing through the eastern Himalayan valleys and near Pasighat.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Golden Pagoda</h3>
+        <p>A beautiful Buddhist temple complex at Namsai, known for its golden architecture.</p>
+      </div>
+    </article>
 
-<article class="card">
-<small>DIBANG VALLEY</small>
-<h3>Dibang River</h3>
-<p>A beautiful river system flowing through the remote Dibang Valley.</p>
-</article>
-
-<article class="card">
-<small>LOHIT VALLEY</small>
-<h3>Lohit River</h3>
-<p>A major Himalayan river flowing through eastern Arunachal Pradesh.</p>
-</article>
-
-<article class="card">
-<small>SOUTHEASTERN REGION</small>
-<h3>Tirap River</h3>
-<p>A river associated with the southeastern region of Arunachal Pradesh.</p>
-</article>
-
-<article class="card">
-<small>MECHUKA</small>
-<h3>Siyom / Yargyap Chu</h3>
-<p>The beautiful river flowing through the Mechuka Valley.</p>
-</article>
-
-<article class="card">
-<small>TAWANG</small>
-<h3>Tawang Chu</h3>
-<p>A river valley associated with the Tawang region.</p>
-</article>
-
-<article class="card">
-<small>SIANG REGION</small>
-<h3>Yamne River</h3>
-<p>A river in the Upper Siang region and part of the larger Siang river system.</p>
-</article>
-
-</div>
-
-<div class="heading" style="margin-top:65px">
-<span>LAKES & HIGH-ALTITUDE WATERS</span>
-<h2>Beautiful Lakes of Arunachal Pradesh</h2>
-</div>
-
-<div class="place-grid">
-
-<article class="place">
-<h3>Madhuri Lake</h3>
-<p>Sungester Lake near Tawang, surrounded by mountain scenery.</p>
-</article>
-
-<article class="place">
-<h3>Sela Lake</h3>
-<p>A beautiful high-altitude lake near Sela Pass.</p>
-</article>
-
-<article class="place">
-<h3>PTSO Lake</h3>
-<p>A scenic lake in the Tawang region.</p>
-</article>
-
-<article class="place">
-<h3>Ganga Lake</h3>
-<p>Also known as Gyakar Sinyi, located near Itanagar.</p>
-</article>
-
-<article class="place">
-<h3>Mehao Lake</h3>
-<p>A forest-surrounded lake near Roing.</p>
-</article>
-
-<article class="place">
-<h3>Sally Lake</h3>
-<p>A scenic lake in the Roing region.</p>
-</article>
-
-<article class="place">
-<h3>Glow Lake</h3>
-<p>A remote lake in the Wakro region, with access subject to local conditions.</p>
-</article>
-
-<article class="place">
-<h3>Gekar Sinyi</h3>
-<p>A popular natural attraction near the capital region, also known as Ganga Lake.</p>
-</article>
-
-</div>
+    <article class="card">
+      <div class="card-content">
+        <h3>Thupsung Dhargye Ling</h3>
+        <p>A prominent Buddhist learning and cultural centre in Dirang.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- WATERFALLS -->
+<section class="section" id="nature">
+  <h2 class="section-heading" style="text-align:center">Rivers, Lakes & Valleys</h2>
+  <p class="section-subtitle">
+    Experience the natural beauty of the Eastern Himalayas.
+  </p>
 
-<section class="section-dark">
-<div class="heading">
-<span>WATERFALLS & VALLEYS</span>
-<h2>Waterfalls and Scenic Valleys</h2>
-<p>Discover the natural beauty of Arunachal Pradesh.</p>
-</div>
+  <div class="grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Sela Lake</h3>
+        <p>A high-altitude lake surrounded by dramatic Himalayan mountain scenery near Sela Pass.</p>
+      </div>
+    </article>
 
-<div class="place-grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Sangestar Tso</h3>
+        <p>A spectacular high-altitude lake in the Tawang region, also known as Madhuri Lake.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Nuranang Falls</h3>
-<p>A spectacular waterfall near Jang in the Tawang region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Ganga Lake</h3>
+        <p>A scenic lake near Itanagar surrounded by green hills and forests.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Bap Teng Kang Waterfall</h3>
-<p>A waterfall and natural attraction in the Tawang region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Siang River</h3>
+        <p>A major river system flowing through the beautiful landscapes of Arunachal Pradesh.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Jia Waterfall</h3>
-<p>A natural attraction in the West Kameng region.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Subansiri River</h3>
+        <p>A beautiful river valley known for its scenic landscapes and natural surroundings.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Sangti Valley</h3>
-<p>A peaceful valley known for river scenery and mountain landscapes.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Lohit River</h3>
+        <p>A spectacular river flowing through eastern Arunachal Pradesh.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Ziro Valley</h3>
-<p>A beautiful cultural landscape of paddy fields and pine-covered hills.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Dibang Valley</h3>
+        <p>A remote region featuring forests, rivers, mountains and remarkable biodiversity.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Mechuka Valley</h3>
-<p>A spectacular valley surrounded by mountains and the Siyom River.</p>
-</article>
-
-<article class="place">
-<h3>Dibang Valley</h3>
-<p>A remote region of high mountains, forests and rivers.</p>
-</article>
-
-<article class="place">
-<h3>Yarlung Valley</h3>
-<p>A scenic valley in the Mechuka region.</p>
-</article>
-
-<article class="place">
-<h3>Gorichen Mountain Region</h3>
-<p>A dramatic high Himalayan landscape in the Tawang region.</p>
-</article>
-
-</div>
+    <article class="place">
+      <div class="place-content">
+        <h3>Ziro Valley</h3>
+        <p>A beautiful valley famous for its landscapes and Apatani cultural heritage.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- WILDLIFE AND NATURE -->
+<section class="section dark">
+  <h2 class="section-heading" style="text-align:center">Waterfalls & Mountain Passes</h2>
+  <p class="section-subtitle">
+    Discover beautiful mountain routes and natural attractions.
+  </p>
 
-<section id="nature">
-<div class="heading">
-<span>BIODIVERSITY & ECO TOURISM</span>
-<h2>National Parks, Wildlife & Nature</h2>
-<p>Discover the rich biodiversity of Arunachal Pradesh.</p>
-</div>
+  <div class="grid">
+    <article class="card">
+      <div class="card-content">
+        <h3>Nuranang Waterfall</h3>
+        <p>A spectacular waterfall near Jang in the Tawang region.</p>
+      </div>
+    </article>
 
-<div class="place-grid">
+    <article class="card">
+      <div class="card-content">
+        <h3>Sela Pass</h3>
+        <p>A famous high-altitude mountain pass connecting the Dirang and Tawang regions.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Namdapha National Park</h3>
-<p>A major protected forest landscape known for rich biodiversity and wildlife.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Bum La Pass</h3>
+        <p>A high-altitude border pass near Tawang. Special permits and local regulations apply.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Mouling National Park</h3>
-<p>A protected Himalayan landscape in the Siang region.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Jung Region</h3>
+        <p>A scenic mountain area known for waterfalls and beautiful natural surroundings.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Pakke Tiger Reserve</h3>
-<p>Known for its forests, elephants, tigers and hornbill conservation.</p>
-</article>
+    <article class="card">
+      <div class="card-content">
+        <h3>Mayodia Pass</h3>
+        <p>A mountain pass near Roing known for winter scenery and beautiful landscapes.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Eaglenest Wildlife Sanctuary</h3>
-<p>A renowned birdwatching and biodiversity destination in West Kameng.</p>
-</article>
-
-<article class="place">
-<h3>Mehao Wildlife Sanctuary</h3>
-<p>A forest and wildlife destination in the Lower Dibang Valley region.</p>
-</article>
-
-<article class="place">
-<h3>Dibang Wildlife Sanctuary</h3>
-<p>A remote protected Himalayan landscape with exceptional biodiversity.</p>
-</article>
-
-<article class="place">
-<h3>D'Ering Memorial Wildlife Sanctuary</h3>
-<p>A riverine wildlife sanctuary near Pasighat.</p>
-</article>
-
-<article class="place">
-<h3>Talley Valley Wildlife Sanctuary</h3>
-<p>A forest and biodiversity destination near Ziro.</p>
-</article>
-
-<article class="place">
-<h3>Sessa Orchid Sanctuary</h3>
-<p>A protected area known for its rich orchid diversity.</p>
-</article>
-
-<article class="place">
-<h3>Kane Wildlife Sanctuary</h3>
-<p>A protected forest area in the West Siang region.</p>
-</article>
-
-<article class="place">
-<h3>Itanagar Wildlife Sanctuary</h3>
-<p>A nature destination near the capital city.</p>
-</article>
-
-<article class="place">
-<h3>Pakhui Forest Region</h3>
-<p>A protected forest landscape associated with Pakke Tiger Reserve.</p>
-</article>
-
-</div>
+    <article class="card">
+      <div class="card-content">
+        <h3>Hapoli</h3>
+        <p>A gateway to the beautiful Ziro Valley and surrounding villages.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- CULTURE AND HERITAGE -->
+<section class="section" id="wildlife">
+  <h2 class="section-heading" style="text-align:center">Wildlife & Nature</h2>
+  <p class="section-subtitle">
+    Explore the forests and biodiversity of Arunachal Pradesh.
+  </p>
 
-<section class="section-dark">
-<div class="heading">
-<span>TRIBAL CULTURE & HISTORY</span>
-<h2>Culture, Heritage & Historical Places</h2>
-<p>Explore the diverse traditions and historical identity of Arunachal Pradesh.</p>
-</div>
+  <div class="grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Namdapha National Park</h3>
+        <p>A remarkable protected area known for its rich biodiversity and forest ecosystems.</p>
+      </div>
+    </article>
 
-<div class="place-grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Pakke Tiger Reserve</h3>
+        <p>A protected forest landscape famous for hornbills and wildlife conservation.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Apatani Cultural Villages</h3>
-<p>Discover the traditional villages and cultural landscape of the Apatani community around Ziro.</p>
-</article>
+    <article class="place">
+      <div class="place-content">
+        <h3>Eaglenest Wildlife Sanctuary</h3>
+        <p>A renowned birdwatching destination with exceptional Himalayan biodiversity.</p>
+      </div>
+    </article>
 
-<article class="place">
-<h3>Ita Fort</h3>
-<p>An important historical fort in Itanagar.</p>
-</article>
-
-<article class="place">
-<h3>Jawaharlal Nehru Museum</h3>
-<p>Explore indigenous culture, traditional crafts and heritage in Itanagar.</p>
-</article>
-
-<article class="place">
-<h3>Malinithan</h3>
-<p>An archaeological and heritage site associated with ancient temple ruins.</p>
-</article>
-
-<article class="place">
-<h3>Bhismaknagar Fort</h3>
-<p>An important archaeological heritage site in the Lower Dibang Valley region.</p>
-</article>
-
-<article class="place">
-<h3>Rukmini Nati</h3>
-<p>A historical and cultural heritage location associated with the Lohit region.</p>
-</article>
-
-<article class="place">
-<h3>Parashuram Kund</h3>
-<p>An important Hindu pilgrimage site on the Lohit River.</p>
-</article>
-
-<article class="place">
-<h3>Tribal Heritage Villages</h3>
-<p>Discover Monpa, Apatani, Adi, Nyishi, Galo, Mishmi, Tai-Khamti and other indigenous cultures through respectful local experiences.</p>
-</article>
-
-<article class="place">
-<h3>Local Festivals</h3>
-<p>Explore cultural celebrations such as Losar, Nyokum, Dree, Solung, Si-Donyi, Mopin and other community festivals.</p>
-</article>
-
-</div>
+    <article class="place">
+      <div class="place-content">
+        <h3>Mehao Wildlife Sanctuary</h3>
+        <p>A forest and wildlife destination in the Lower Dibang Valley region.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- TOURIST CIRCUITS -->
+<section class="section dark" id="culture">
+  <h2 class="section-heading" style="text-align:center">Culture & Festivals</h2>
+  <p class="section-subtitle">
+    Experience the traditions and celebrations of Arunachal Pradesh.
+  </p>
 
-<section id="circuits">
-<div class="heading">
-<span>OFFICIAL TOURISM CIRCUITS</span>
-<h2>Explore Arunachal Through Travel Circuits</h2>
-<p>Different regions can be explored through separate journeys. These are destination circuits, not fixed-duration itineraries.</p>
-</div>
-
-<div class="circuit">
-<h3>1. Tawang Circuit</h3>
-<p>Tezpur – Bhalukpong – Bomdila – Dirang – Tawang.</p>
-</div>
-
-<div class="circuit">
-<h3>2. Seijosa Circuit</h3>
-<p>Tezpur – Seijosa – Bhalukpong.</p>
-</div>
-
-<div class="circuit">
-<h3>3. Central Arunachal Circuit</h3>
-<p>Itanagar – Ziro – Daporijo – Aalo – Pasighat.</p>
-</div>
-
-<div class="circuit">
-<h3>4. Upper Subansiri Circuit</h3>
-<p>Ziro – Palin – Nyapin – Sangram – Koloriang.</p>
-</div>
-
-<div class="circuit">
-<h3>5. Siang Valley Circuit</h3>
-<p>Pasighat – Jengging – Yingkiong – Tuting.</p>
-</div>
-
-<div class="circuit">
-<h3>6. East Kameng Circuit</h3>
-<p>Doimukh – Sagalee – Pakke Kessang – Seppa.</p>
-</div>
-
-<div class="circuit">
-<h3>7. Dibang Valley Circuit</h3>
-<p>Roing – Mayudia – Anini.</p>
-</div>
-
-<div class="circuit">
-<h3>8. Mechuka Circuit</h3>
-<p>Aalo – Mechuka.</p>
-</div>
-
-<div class="circuit">
-<h3>9. Lohit & Anjaw Circuit</h3>
-<p>Tinsukia – Tezu – Hayuliang.</p>
-</div>
-
-<div class="circuit">
-<h3>10. Namdapha Circuit</h3>
-<p>Margherita – Miao – Namdapha – Vijoynagar.</p>
-</div>
-
-<div class="circuit">
-<h3>11. Changlang Circuit</h3>
-<p>Jairampur – Manmao – Nampong – Pangsau Pass.</p>
-</div>
-
-<div class="circuit">
-<h3>12. Tirap & Longding Circuit</h3>
-<p>Dibrugarh – Deomali – Hakanjuri – Khonsa.</p>
-</div>
-
-<div class="circuit">
-<h3>13. Daporijo Circuit</h3>
-<p>Daporijo – Taliha – Siyum – Nacho.</p>
-</div>
-
-<div class="circuit">
-<h3>14. Longding Circuit</h3>
-<p>Dibrugarh – Kanubari – Longding.</p>
-</div>
-
-<div class="note">
-<strong>Important:</strong> These circuits are geographical travel concepts, not guaranteed open routes. Road access, travel permissions and local conditions must be confirmed before departure.
-</div>
+  <div class="feature-list">
+    <div class="feature">
+      <h3>Losar Festival</h3>
+      <p>A traditional Tibetan Buddhist New Year celebration observed in parts of the region.</p>
+    </div>
+    <div class="feature">
+      <h3>Siang River Festival</h3>
+      <p>A cultural and tourism celebration associated with the Siang region.</p>
+    </div>
+    <div class="feature">
+      <h3>Nyokum</h3>
+      <p>A major traditional festival of the Nyishi community.</p>
+    </div>
+    <div class="feature">
+      <h3>Solung</h3>
+      <p>An important agricultural festival celebrated by the Adi community.</p>
+    </div>
+    <div class="feature">
+      <h3>Myoko</h3>
+      <p>A traditional community festival of the Apatani people.</p>
+    </div>
+    <div class="feature">
+      <h3>Dree Festival</h3>
+      <p>A major agricultural festival celebrated in the Ziro Valley.</p>
+    </div>
+  </div>
 </section>
 
-<!-- GALLERY -->
+<section class="section" id="circuits">
+  <h2 class="section-heading" style="text-align:center">Popular Travel Circuits</h2>
+  <p class="section-subtitle">
+    Suggested routes for exploring different regions of Arunachal Pradesh.
+    Actual travel time depends on road and weather conditions.
+  </p>
 
-<section class="section-dark">
-<div class="heading">
-<span>TRAVEL MEMORIES</span>
-<h2>Discover the Beauty of Arunachal</h2>
-<p>Mountains, monasteries, rivers and unforgettable landscapes.</p>
-</div>
+  <div class="grid">
+    <article class="place">
+      <div class="place-content">
+        <h3>Tawang Circuit</h3>
+        <p>Guwahati – Bhalukpong – Bomdila – Dirang – Tawang – Sela Pass – Guwahati.</p>
+      </div>
+    </article>
 
-<div class="gallery">
-<img src="Tawang-Arunachal-Pradesh1.webp" alt="Arunachal Pradesh Himalayan landscape">
-<img src="ASSAM.jpg" alt="Northeast India landscape">
-</div>
+    <article class="place">
+      <div class="place-content">
+        <h3>Ziro Circuit</h3>
+        <p>Itanagar – Ziro – Hapoli – Apatani Villages – Itanagar.</p>
+      </div>
+    </article>
+
+    <article class="place">
+      <div class="place-content">
+        <h3>Mechuka Circuit</h3>
+        <p>Along – Mechuka – Samten Yongcha Monastery – Local Villages.</p>
+      </div>
+    </article>
+
+    <article class="place">
+      <div class="place-content">
+        <h3>Dibang Valley Circuit</h3>
+        <p>Roing – Mayodia – Anini – Dibang Valley.</p>
+      </div>
+    </article>
+
+    <article class="place">
+      <div class="place-content">
+        <h3>Eastern Arunachal Circuit</h3>
+        <p>Tezu – Namsai – Golden Pagoda – Wakro – Lohit region.</p>
+      </div>
+    </article>
+
+    <article class="place">
+      <div class="place-content">
+        <h3>Siang Circuit</h3>
+        <p>Pasighat – Along – Yingkiong – Siang River region.</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- TRAVEL ADVISORY -->
+<section class="section">
+  <h2 class="section-heading" style="text-align:center">Arunachal Photo Gallery</h2>
+  <p class="section-subtitle">
+    A glimpse of the mountains, valleys and natural beauty of Arunachal Pradesh.
+  </p>
 
-<section>
-<div class="heading">
-<span>TRAVEL INFORMATION</span>
-<h2>Before You Visit Arunachal Pradesh</h2>
-</div>
-
-<div class="note">
-<strong>Inner Line Permit:</strong>
-Indian domestic visitors generally require an Inner Line Permit (ILP) to enter Arunachal Pradesh. Check the current official permit requirements before travelling.
-</div>
-
-<div class="note">
-<strong>Protected and Border Areas:</strong>
-Some locations, including Bumla Pass and certain remote border regions, require additional permissions or authorised arrangements. Access may be restricted.
-</div>
-
-<div class="note">
-<strong>Road & Weather Conditions:</strong>
-Mountain roads, high-altitude passes and remote destinations may be affected by snowfall, landslides, rain and other conditions. Confirm local access before departure.
-</div>
-
-<div class="note">
-<strong>Responsible Tourism:</strong>
-Respect local customs, monasteries, sacred places, indigenous communities, wildlife and the natural environment. Follow photography and visitor rules.
-</div>
+  <div class="gallery">
+    <img src="Tawang-Arunachal-Pradesh1.webp" alt="Arunachal Pradesh mountain scenery" loading="lazy">
+    <img src="ASSAM.jpg" alt="Northeast India landscape" loading="lazy">
+  </div>
 </section>
 
-<!-- CONTACT -->
+<section class="section">
+  <h2 class="section-heading" style="text-align:center">Travel Information</h2>
 
-<section class="cta" id="contact">
-<div class="eyebrow">YOUR JOURNEY, OUR PASSION</div>
+  <div class="notice">
+    <h3>Important Travel Advisory</h3>
+    <p>
+      Visitors should check current entry requirements, Inner Line Permit
+      (ILP) rules, road conditions and local restrictions before travelling.
+      Certain border and protected areas may require additional permissions.
+      Weather conditions can affect mountain roads, especially during winter
+      and the monsoon season.
+    </p>
+  </div>
+</section>
 
-<h2>Plan Your Arunachal Journey</h2>
+<section class="contact" id="contact">
+  <h2>Explore Arunachal Pradesh with MTTA</h2>
+  <p>
+    Let Mountain Tour & Travel Agency help you plan your next
+    Northeast India journey.
+  </p>
+  <p><strong>Three Brothers, One Dream – One Journey</strong></p>
+  <p>Your Journey, Our Passion.</p>
 
-<p>
-Contact Mountain Tour & Travel Agency for customised
-Arunachal Pradesh tours, hotel assistance, transport,
-group tours and travel enquiries.
-</p>
-
-<a class="btn"
-href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20plan%20an%20Arunachal%20Pradesh%20tour."
-target="_blank">
-ENQUIRE ON WHATSAPP ↗
-</a>
-
+  <a class="btn" href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20plan%20an%20Arunachal%20Pradesh%20tour." target="_blank">
+    Enquire on WhatsApp
+  </a>
 </section>
 
 <footer>
-<p><strong>Mountain Tour & Travel Agency (MTTA)</strong></p>
-<p>Three Brothers, One Dream – One Journey</p>
-<p>Your Journey, Our Passion</p>
-<p>Charaideo, Assam, India</p>
-<p>WhatsApp: +91 60023 89420</p>
-<p>© 2026 MTTA. All Rights Reserved.</p>
-<p><a href="index.html">← Back to Home</a></p>
+  <p><strong>MOUNTAIN TOUR & TRAVEL AGENCY (MTTA)</strong></p>
+  <p>Founder & Managing Director: KHIROD MOHAN</p>
+  <p>Charaideo, Assam, India</p>
+  <p>Phone: +91 99547 06995 | WhatsApp: +91 60023 89420</p>
+  <p>Email: mountaintourandtravelagency@gmail.com</p>
+  <p>Three Brothers, One Dream – One Journey</p>
+  <p>© 2026 Mountain Tour & Travel Agency. All Rights Reserved.</p>
 </footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/916002389420"
+   target="_blank"
+   aria-label="Chat with MTTA on WhatsApp">
+   WhatsApp Booking
+</a>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const cards = document.querySelectorAll(
+    "#destinations .place, #monasteries .card, #nature .place, .section.dark .card, #wildlife .place"
+  );
+
+  async function getPhoto(card) {
+    const heading = card.querySelector("h3");
+    if (!heading) return;
+
+    const name = heading.textContent.trim();
+    const img = document.createElement("img");
+    img.className = "destination-photo";
+    img.alt = name + " Arunachal Pradesh";
+    img.loading = "lazy";
+
+    card.insertBefore(img, card.firstChild);
+
+    try {
+      const query = name + " Arunachal Pradesh";
+      const api = "https://commons.wikimedia.org/w/api.php" +
+        "?action=query&generator=search" +
+        "&gsrsearch=" + encodeURIComponent(query) +
+        "&gsrnamespace=6&gsrlimit=8" +
+        "&prop=imageinfo&iiprop=url" +
+        "&iiurlwidth=900&format=json&origin=*";
+
+      const response = await fetch(api);
+      if (!response.ok) throw new Error("Request failed");
+
+      const data = await response.json();
+      const pages = data.query && data.query.pages;
+      if (!pages) throw new Error("No image results");
+
+      const files = Object.values(pages);
+      const photo = files.find(file =>
+        file.imageinfo &&
+        file.imageinfo[0] &&
+        file.imageinfo[0].thumburl
+      );
+
+      if (!photo) throw new Error("No usable image");
+
+      img.src = photo.imageinfo[0].thumburl;
+
+      const credit = document.createElement("small");
+      credit.className = "photo-credit";
+      const link = document.createElement("a");
+      link.href = photo.imageinfo[0].descriptionurl;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = "Image source: Wikimedia Commons";
+      credit.appendChild(link);
+      card.appendChild(credit);
+
+    } catch (error) {
+      img.remove();
+
+      const credit = document.createElement("small");
+      credit.className = "photo-credit";
+      const link = document.createElement("a");
+      link.href = "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=" +
+        encodeURIComponent(name + " Arunachal Pradesh");
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = "Search photos";
+      credit.appendChild(link);
+      card.appendChild(credit);
+    }
+  }
+
+  cards.forEach((card, index) => {
+    setTimeout(() => getPhoto(card), index * 250);
+  });
+});
+</script>
 
 </body>
 </html>

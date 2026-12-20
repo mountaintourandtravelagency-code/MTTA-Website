@@ -361,6 +361,7 @@ section {
   font-size: 13px;
 }
 
+
 /* DESTINATIONS */
 
 .destinations-section {
@@ -385,27 +386,42 @@ section {
 }
 
 .dest-tawang {
-  background-image: url('tawang.jpg');
+  background-image: url('Tawang-Arunachal-Pradesh1.webp');
 }
 
 .dest-meghalaya {
-  background-image: url('meghalaya.jpg');
+  background-image: url('Living_Roots_Bridge.jpg');
 }
 
 .dest-kaziranga {
-  background-image: url('kaziranga.jpg');
+  background-image: url('elephants-playing-in-kaziranga-national-park.jpg');
 }
 
 .dest-bhutan {
-  background-image: url('bhutan.jpg');
+  background-image: url('Paro_Taktsang,_Bhutan_(49694550076).jpg');
 }
 
 .dest-nagaland {
-  background-image: url('nagaland.jpg');
+  background-color: #18352a;
 }
 
 .dest-manali {
-  background-image: url('manali.jpg');
+  background-image: url('Solang_valley_in_manali.jpg');
+}
+
+.destination-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 10%,
+    rgba(2,10,6,.9)
+  );
+}
+
+.destination-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--gold);
 }
 
 .destination-card::after {

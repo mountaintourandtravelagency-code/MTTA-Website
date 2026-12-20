@@ -23,6 +23,33 @@
       background-position: center;
       background-repeat: no-repeat;
     }
+
+    /* MTTA HERO VIDEO */
+    .hero {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .hero-shade {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .hero-content,
+    .hero-bottom {
+      position: relative;
+      z-index: 2;
+    }
   </style>
 </head>
 
@@ -59,17 +86,25 @@
 
   <main>
 
-  <!-- HERO VIDEO -->
-<section class="hero" id="home">
-  
-<video class="hero-video" id="heroVideo" autoplay muted playsinline>
-  <source src="assam-hero-logo-bright.mp4" type="video/mp4">
-</video>
+    <!-- HERO VIDEO -->
+    <section class="hero" id="home">
 
+      <video
+        class="hero-video"
+        id="heroVideo"
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+      >
+        <source src="./assam-hero-logo-bright.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
 
-  <div class="hero-shade"></div>
+      <div class="hero-shade"></div>
 
-  <div class="hero-content">
+      <div class="hero-content">
+
         <p class="eyebrow">MOUNTAIN TOUR & TRAVEL AGENCY</p>
 
         <h1>
@@ -90,12 +125,14 @@
         <p class="tagline">
           Three Brothers, One Dream – One Journey
         </p>
+
       </div>
 
       <div class="hero-bottom">
         <span>ASSAM · ARUNACHAL · MEGHALAYA · NORTHEAST INDIA</span>
         <span>YOUR JOURNEY, OUR PASSION</span>
       </div>
+
     </section>
 
     <!-- TRUST -->
@@ -645,7 +682,7 @@
 
     <div class="footer-bottom">
       <span>
-        © <span id="year"></span> Mountain Tour & Travel Agency.
+        © <span id="currentYear"></span> Mountain Tour & Travel Agency.
         All rights reserved.
       </span>
       <span>Made for memorable journeys.</span>

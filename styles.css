@@ -1543,3 +1543,70 @@ footer {
   }
 }
 
+/* MTTA LUXURY HEADER - FINAL STYLE */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap');
+
+.site-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  background: #071b14 !important;
+  border-bottom: 2px solid #c9a86a !important;
+}
+
+/* LOGO - KEEP SAME SIZE */
+.site-header .brand img {
+  width: 180px !important;
+  height: 120px !important;
+  object-fit: contain !important;
+}
+
+/* CENTER NAVIGATION */
+#mainNav {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: clamp(8px, 1.2vw, 18px) !important;
+  margin: 0 !important;
+}
+
+/* PREMIUM FONT AND COLOUR */
+#mainNav a {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: .2px !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  transition: color .3s ease !important;
+}
+
+#mainNav a:hover {
+  color: #d8b56f !important;
+}
+
+/* GOLD BOOK BUTTON */
+#mainNav .nav-book {
+  background: linear-gradient(135deg, #e0c17e, #bd9650) !important;
+  color: #10251e !important;
+  font-weight: 800 !important;
+  border-radius: 3px !important;
+  padding: 14px 20px !important;
+}
+
+/* MOBILE */
+@media (max-width: 1050px) {
+  #mainNav {
+    justify-content: flex-start !important;
+  }
+}
+

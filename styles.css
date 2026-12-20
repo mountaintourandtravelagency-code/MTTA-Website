@@ -132,3 +132,57 @@ footer{background:#0b1b15;color:#e7ece8;padding:60px 7% 20px}
  .section{padding:65px 6%}.form-row{grid-template-columns:1fr;gap:0}.form-title{align-items:flex-start;flex-direction:column}
  .footer-main{grid-template-columns:1fr;gap:25px}.footer-bottom{flex-direction:column}.floating-whatsapp{right:12px;bottom:12px}
 }
+
+/* MTTA LUXURY PACKAGE UPGRADE */
+
+.package-card {
+  overflow: hidden;
+  border: 1px solid #e8e2d5;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px #10251e20;
+}
+
+.package-photo {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+}
+
+.package-info {
+  padding: 27px;
+}
+
+.package-info h3 {
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.package-info p {
+  margin: 9px 0;
+  line-height: 1.7;
+}
+
+.package-info p strong {
+  color: #18382b;
+}
+
+.package-bottom {
+  margin-top: 22px;
+  padding-top: 17px;
+}
+
+.package-bottom a {
+  background: #10251e;
+  color: #d7b77a;
+  padding: 10px 15px;
+  transition: .3s;
+}
+
+.package-bottom a:hover {
+  background: #c9a86a;
+  color: #10251e;
+}

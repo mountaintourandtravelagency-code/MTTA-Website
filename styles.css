@@ -1445,3 +1445,18 @@ footer {
     font-size: 25px;
   }
 }
+
+/* BIG MTTA HEADER LOGO */
+.site-header {
+  min-height: 140px;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+}
+
+.site-header .brand img {
+  width: 150px;
+  height: 110px;
+  object-fit: contain;
+  display: block;
+}

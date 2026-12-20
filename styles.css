@@ -1469,3 +1469,108 @@ footer {
   min-height: 150px !important;
   padding: 15px 25px !important;
 }
+
+/* MTTA PREMIUM HEADER DESIGN */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  min-height: 105px;
+  padding: 12px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: rgba(7, 25, 18, 0.94);
+  border-bottom: 1px solid rgba(201,168,106,.5);
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand img {
+  width: 95px;
+  height: 78px;
+  object-fit: contain;
+}
+
+#mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 17px;
+}
+
+#mainNav a {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: .3s;
+}
+
+#mainNav a:hover {
+  color: #d4af62;
+}
+
+#mainNav .nav-book {
+  background: #c9a86a;
+  color: #07130f;
+  padding: 12px 20px;
+  font-weight: 700;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    min-height: 85px;
+  }
+
+  .brand img {
+    width: 75px;
+    height: 65px;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: 0;
+    color: #d4af62;
+    font-size: 30px;
+    cursor: pointer;
+  }
+
+  #mainNav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 15px 6%;
+    background: #07130f;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  #mainNav.open {
+    display: flex;
+  }
+
+  #mainNav a {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(201,168,106,.25);
+  }
+
+  #mainNav .nav-book {
+    text-align: center;
+    margin-top: 12px;
+  }
+}

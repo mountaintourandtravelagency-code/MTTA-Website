@@ -494,3 +494,46 @@ footer strong {
     margin: 10px 0 0;
   }
 }
+/* MTTA PREMIUM HEADER FIX */
+header {
+  min-height: 100px !important;
+  height: 100px !important;
+  padding: 10px 5% !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+header .logo {
+  display: flex !important;
+  align-items: center !important;
+  width: 230px !important;
+  height: 80px !important;
+  flex-shrink: 0 !important;
+}
+
+header .logo img {
+  width: 230px !important;
+  height: 80px !important;
+  max-width: 230px !important;
+  object-fit: contain !important;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+@media (max-width: 768px) {
+  header {
+    height: 80px !important;
+    min-height: 80px !important;
+  }
+
+  header .logo,
+  header .logo img {
+    width: 150px !important;
+    height: 60px !important;
+  }
+}

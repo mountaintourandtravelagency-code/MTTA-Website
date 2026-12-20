@@ -1,2 +1,0 @@
-# MTTA-Website
-MTTA

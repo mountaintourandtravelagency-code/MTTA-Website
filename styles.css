@@ -1610,3 +1610,169 @@ footer {
   }
 }
 
+/* =================================
+   MTTA NEW FIVE COLOUR THEME 2026
+   ================================= */
+
+:root {
+  --green: #145c3b;
+  --deep: #092b20;
+  --gold: #f2c230;
+  --cream: #ffffff;
+  --white: #ffffff;
+  --muted: #e3e9e5;
+  --line: rgba(242,194,48,.35);
+
+  --mtta-red: #c62828;
+  --mtta-blue: #174a8b;
+  --mtta-yellow: #f2c230;
+  --mtta-green: #145c3b;
+}
+
+/* HEADER */
+.site-header {
+  background: #092b20 !important;
+  border-bottom: 3px solid var(--mtta-yellow) !important;
+}
+
+#mainNav a {
+  color: #ffffff !important;
+}
+
+#mainNav a:hover {
+  color: var(--mtta-yellow) !important;
+}
+
+#mainNav .nav-book {
+  background: var(--mtta-red) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--mtta-yellow) !important;
+}
+
+/* HERO - KEEP ORIGINAL VIDEO */
+.hero {
+  background-color: var(--deep);
+}
+
+.hero .eyebrow,
+.hero h1 em,
+.hero .tagline {
+  color: var(--mtta-yellow) !important;
+}
+
+/* ABOUT */
+.about-section {
+  background: var(--mtta-green) !important;
+}
+
+/* DESTINATIONS */
+.destinations-section {
+  background: var(--mtta-blue) !important;
+}
+
+/* PACKAGES */
+.packages-section {
+  background: #ffffff !important;
+  color: var(--deep) !important;
+}
+
+.package-card {
+  background: #f5f7fa !important;
+  border: 1px solid var(--mtta-blue) !important;
+}
+
+.packages-section h2,
+.package-info h3 {
+  color: var(--deep) !important;
+}
+
+.package-type,
+.package-bottom a {
+  color: var(--mtta-red) !important;
+}
+
+/* ASSAMESE HERITAGE */
+.heritage-section {
+  background: var(--mtta-green) !important;
+}
+
+/* SERVICES */
+.services-section {
+  background: var(--mtta-blue) !important;
+}
+
+.service {
+  background: #ffffff !important;
+  color: var(--deep) !important;
+  border: 1px solid var(--mtta-yellow) !important;
+}
+
+.service h3 {
+  color: var(--mtta-green) !important;
+}
+
+.service p {
+  color: #425064 !important;
+}
+
+/* REVIEWS */
+.reviews-section {
+  background: var(--mtta-blue) !important;
+}
+
+.review-invite {
+  background: #ffffff !important;
+  color: var(--deep) !important;
+}
+
+/* BOOKING */
+.booking-section {
+  background: var(--mtta-yellow) !important;
+  color: var(--deep) !important;
+}
+
+.booking-form {
+  background: #ffffff !important;
+  border-top: 5px solid var(--mtta-red) !important;
+}
+
+.booking-form button,
+.btn-gold {
+  background: var(--mtta-red) !important;
+  color: #ffffff !important;
+  border-color: var(--mtta-red) !important;
+}
+
+/* FOOTER */
+footer {
+  background: var(--deep) !important;
+  border-top: 3px solid var(--mtta-yellow) !important;
+}
+
+.footer-main h4,
+.footer-monogram {
+  color: var(--mtta-yellow) !important;
+}
+
+/* WHATSAPP */
+.floating-whatsapp {
+  background: var(--mtta-green) !important;
+  border: 2px solid var(--mtta-yellow) !important;
+  color: #ffffff !important;
+}
+
+/* POPUP */
+.heritage-modal-content {
+  background: var(--mtta-green) !important;
+  border-color: var(--mtta-yellow) !important;
+}
+
+@media (max-width: 700px) {
+  #mainNav {
+    background: var(--deep) !important;
+  }
+
+  #mainNav .nav-book {
+    background: var(--mtta-red) !important;
+  }
+}

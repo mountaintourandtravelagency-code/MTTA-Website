@@ -1223,3 +1223,119 @@ footer {
     scroll-behavior: auto !important;
   }
 }
+
+/* MTTA LUXURY ASSAMESE HERITAGE GALLERY */
+
+.heritage-section {
+  background: #091812;
+}
+
+.heritage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.heritage-card {
+  position: relative;
+  min-height: 320px;
+  overflow: hidden;
+  border: 1px solid rgba(205, 166, 87, .55);
+  background: #18352a;
+  background-position: center;
+  background-size: cover;
+  cursor: pointer;
+  transition: .35s ease;
+}
+
+.heritage-bihu {
+  background-image: url('bihu.jpg');
+}
+
+.heritage-gamosa {
+  background-image: url('gamosa.jpg');
+}
+
+.heritage-japi {
+  background-image: url('japi.jpg');
+}
+
+.heritage-silk {
+  background-image: url('sualkuchi-silk.jpg');
+}
+
+.heritage-majuli {
+  background-image: url('majuli.jpg');
+}
+
+.heritage-sattriya {
+  background-image: url('sattriya.jpg');
+}
+
+.heritage-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,.94),
+    rgba(0,0,0,.05)
+  );
+}
+
+.heritage-card:hover {
+  transform: translateY(-7px);
+  border-color: #d4af62;
+}
+
+.heritage-content {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  padding: 24px;
+  color: white;
+}
+
+.heritage-content span {
+  color: #d4af62;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.heritage-content h3 {
+  font: 27px 'Playfair Display', serif;
+  margin: 8px 0;
+}
+
+.heritage-content p {
+  font-size: 13px;
+  color: #e5e5e5;
+}
+
+.heritage-content b {
+  display: inline-block;
+  color: #d4af62;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  .heritage-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .heritage-card {
+    min-height: 250px;
+  }
+
+  .heritage-content {
+    padding: 14px;
+  }
+
+  .heritage-content h3 {
+    font-size: 20px;
+  }
+}

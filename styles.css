@@ -1574,3 +1574,118 @@ footer {
     margin-top: 12px;
   }
 }
+
+/* =================================
+   MTTA FINAL PREMIUM HEADER
+================================= */
+
+.site-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+  min-height: 112px !important;
+  padding: 10px 4% !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: rgba(7, 25, 18, 0.96);
+  border-bottom: 1px solid rgba(201,168,106,.55);
+  backdrop-filter: blur(14px);
+}
+
+.site-header .brand {
+  display: flex !important;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.site-header .brand img {
+  display: block !important;
+  width: 115px !important;
+  height: 90px !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
+
+#mainNav {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+#mainNav a {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: .3s;
+}
+
+#mainNav a:hover {
+  color: #d4af62;
+}
+
+#mainNav .nav-book {
+  background: #c9a86a;
+  color: #07130f;
+  padding: 12px 18px;
+  font-weight: 700;
+}
+
+.menu-toggle {
+  display: none !important;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1050px) {
+
+  .site-header {
+    min-height: 90px !important;
+    padding: 8px 5% !important;
+  }
+
+  .site-header .brand img {
+    width: 85px !important;
+    height: 72px !important;
+  }
+
+  .menu-toggle {
+    display: block !important;
+    background: none;
+    border: 0;
+    color: #d4af62;
+    font-size: 30px;
+    cursor: pointer;
+  }
+
+  #mainNav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 15px 6%;
+    background: #07130f;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid rgba(201,168,106,.4);
+  }
+
+  #mainNav.open {
+    display: flex !important;
+  }
+
+  #mainNav a {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(201,168,106,.2);
+  }
+
+  #mainNav .nav-book {
+    text-align: center;
+    margin-top: 10px;
+  }
+}

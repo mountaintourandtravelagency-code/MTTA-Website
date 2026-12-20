@@ -1424,13 +1424,13 @@ footer {
 
 .heritage-modal-body div p {
   color: #d5ddd6;
-  line-height: 1.8;
-  font-size: 14px;
+  line-height: 2.16;
+  font-size: 15px;
 }
 
 @media (max-width: 600px) {
   .heritage-modal {
-    padding: 12px;
+    padding: 14px;
   }
 
   .heritage-modal-image {
@@ -1446,17 +1446,26 @@ footer {
   }
 }
 
-/* BIG MTTA HEADER LOGO */
-.site-header {
-  min-height: 140px;
-  padding: 15px 25px;
-  display: flex;
-  align-items: center;
+
+/* MTTA LOGO SIZE FIX */
+.site-header .brand {
+  display: flex !important;
+  align-items: center !important;
+  width: auto !important;
+  height: auto !important;
+  flex-shrink: 0 !important;
 }
 
 .site-header .brand img {
-  width: 150px;
-  height: 110px;
-  object-fit: contain;
-  display: block;
+  display: block !important;
+  width: 180px !important;
+  height: 120px !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+}
+
+.site-header {
+  min-height: 150px !important;
+  padding: 15px 25px !important;
 }

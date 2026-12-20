@@ -538,3 +538,131 @@ footer { background: #050d09; color: white; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* =================================
+   MTTA ORIGINAL DESTINATION PHOTOS
+================================= */
+
+/* Main Hero */
+.hero {
+  background-image: url("tawang.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* About Section */
+.about-image {
+  background-image: url("meghalaya.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Destination Cards */
+.dest-tawang {
+  background-image: url("tawang.jpg");
+}
+
+.dest-meghalaya {
+  background-image: url("meghalaya.jpg");
+}
+
+.dest-kaziranga {
+  background-image: url("kaziranga.jpg");
+}
+
+.dest-bhutan {
+  background-image: url("bhutan.jpg");
+}
+
+.dest-nagaland {
+  background-image: url("nagaland.jpg");
+}
+
+.dest-manali {
+  background-image: url("manali.jpg");
+}
+
+/* Tour Package Photos */
+.package-tawang {
+  background-image: url("tawang.jpg");
+}
+
+.package-meghalaya {
+  background-image: url("meghalaya.jpg");
+}
+
+.package-kaziranga {
+  background-image: url("kaziranga.jpg");
+}
+
+/* Photo Display Settings */
+.destination-card,
+.package-photo {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* =================================
+   MTTA ORIGINAL DESTINATION PHOTOS
+================================= */
+
+/* Main Hero */
+.hero {
+  background-image: url("tawang.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* About Section */
+.about-image {
+  background-image: url("meghalaya.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Destination Cards */
+.dest-tawang {
+  background-image: url("tawang.jpg");
+}
+
+.dest-meghalaya {
+  background-image: url("meghalaya.jpg");
+}
+
+.dest-kaziranga {
+  background-image: url("kaziranga.jpg");
+}
+
+.dest-bhutan {
+  background-image: url("bhutan.jpg");
+}
+
+.dest-nagaland {
+  background-image: url("nagaland.jpg");
+}
+
+.dest-manali {
+  background-image: url("manali.jpg");
+}
+
+/* Tour Package Photos */
+.package-tawang {
+  background-image: url("tawang.jpg");
+}
+
+.package-meghalaya {
+  background-image: url("meghalaya.jpg");
+}
+
+.package-kaziranga {
+  background-image: url("kaziranga.jpg");
+}
+
+/* Photo Display Settings */
+.destination-card,
+.package-photo {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

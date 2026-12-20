@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description" content="Mountain Tour & Travel Agency — premium journeys across Northeast India and beyond.">
-  <meta name="theme-color" content="#10251d">
+  <meta name="theme-color" content="#145c3b">
 
   <title>Mountain Tour & Travel Agency | Explore Beyond</title>
 
@@ -15,14 +15,15 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
-<style>
-.heritage-bihu {
-  background-image: url('./bihu.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-</style>
+
+  <style>
+    .heritage-bihu {
+      background-image: url('./bihu.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  </style>
 </head>
 
 <body>
@@ -32,37 +33,34 @@
     Discover Northeast India with care, comfort and local expertise.
   </div>
 
- 
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MTTA home">
+      <img src="./mtta-logo.png.jpeg" alt="Mountain Tour & Travel Agency Logo">
+    </a>
 
-<!-- MTTA PREMIUM HEADER -->
-<header class="site-header">
-  <a class="brand" href="#home" aria-label="MTTA home">
-    <img src="./mtta-logo.png.jpeg"
-         alt="Mountain Tour & Travel Agency Logo">
-  </a>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
 
-  <button class="menu-toggle" id="menuToggle"
-    aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a>
+      <a href="#heritage">Assam Culture</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-book" href="#booking">Book a Trip</a>
+    </nav>
+  </header>
 
-  <nav id="mainNav">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#destinations">Destinations</a>
-    <a href="#packages">Packages</a>
-    <a href="#heritage">Assam Culture</a>
-    <a href="#services">Services</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact</a>
-    <a class="nav-book" href="#booking">Book a Trip</a>
-  </nav>
-</header>
-
-<main>
   <main>
 
-    <!-- HERO WITH FULL HD VIDEO -->
+    <!-- HERO VIDEO -->
     <section class="hero" id="home">
-
       <video class="hero-video" autoplay muted loop playsinline>
         <source src="assam-hero.mp4" type="video/mp4">
       </video>
@@ -98,27 +96,24 @@
       </div>
     </section>
 
-    <!-- TRUST SECTION -->
+    <!-- TRUST -->
     <section class="trust-strip">
       <div>
         <strong>Local Expertise</strong>
         <span>Knowledgeable regional planning</span>
       </div>
-
       <div>
         <strong>Tailor-made Trips</strong>
         <span>Journeys shaped around you</span>
       </div>
-
       <div>
         <strong>Travel Support</strong>
         <span>Assistance from enquiry to return</span>
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT -->
     <section class="section about-section" id="about">
-
       <div class="section-image about-image"></div>
 
       <div class="section-copy">
@@ -168,15 +163,12 @@
           <strong>Our Philosophy:</strong> Your Journey, Our Passion.
         </p>
 
-        <a class="text-link" href="#contact">
-          Get to know MTTA ↗
-        </a>
+        <a class="text-link" href="#contact">Get to know MTTA ↗</a>
       </div>
     </section>
 
     <!-- DESTINATIONS -->
     <section class="section destinations-section" id="destinations">
-
       <div class="section-heading">
         <p class="eyebrow">FIND YOUR NEXT ESCAPE</p>
         <h2>Explore our <em>destinations</em></h2>
@@ -245,9 +237,8 @@
       </div>
     </section>
 
-    <!-- TOUR PACKAGES -->
+    <!-- PACKAGES -->
     <section class="packages-section section" id="packages">
-
       <div class="section-heading">
         <p class="eyebrow">TRAVEL, BEAUTIFULLY PLANNED</p>
         <h2>Featured tour <em>packages</em></h2>
@@ -301,105 +292,101 @@
       </div>
     </section>
 
-    <!-- ASSAMESE CULTURE -->
-    
-<!-- ASSAMESE HERITAGE -->
-<section class="section heritage-section" id="heritage">
-
-  <div class="section-heading">
-    <p class="eyebrow">OUR CULTURE, OUR PRIDE</p>
-    <h2>Discover our <em>heritage</em></h2>
-    <p>Explore the timeless traditions, art and cultural treasures of Assam.</p>
-  </div>
-
-  <div class="heritage-grid">
-
-    <article class="heritage-card heritage-bihu"
-      onclick="openHeritage('bihu')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>FESTIVAL</span>
-        <h3>Bihu</h3>
-        <p>Celebrate Assam's vibrant festivals, music and dance.</p>
-        <b>EXPLORE MORE →</b>
+    <!-- ASSAMESE HERITAGE -->
+    <section class="section heritage-section" id="heritage">
+      <div class="section-heading">
+        <p class="eyebrow">OUR CULTURE, OUR PRIDE</p>
+        <h2>Discover our <em>heritage</em></h2>
+        <p>Explore the timeless traditions, art and cultural treasures of Assam.</p>
       </div>
-    </article>
 
-    <article class="heritage-card heritage-gamosa"
-      onclick="openHeritage('gamosa')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>TRADITION</span>
-        <h3>Gamosa</h3>
-        <p>A symbol of Assamese identity, respect and culture.</p>
-        <b>EXPLORE MORE →</b>
+      <div class="heritage-grid">
+
+        <article class="heritage-card heritage-bihu"
+          onclick="openHeritage('bihu')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>FESTIVAL</span>
+            <h3>Bihu</h3>
+            <p>Celebrate Assam's vibrant festivals, music and dance.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
+        <article class="heritage-card heritage-gamosa"
+          onclick="openHeritage('gamosa')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>TRADITION</span>
+            <h3>Gamosa</h3>
+            <p>A symbol of Assamese identity, respect and culture.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
+        <article class="heritage-card heritage-japi"
+          onclick="openHeritage('japi')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>CRAFT</span>
+            <h3>Assamese Japi</h3>
+            <p>Discover a beautiful symbol of traditional craftsmanship.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
+        <article class="heritage-card heritage-silk"
+          onclick="openHeritage('silk')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>HANDLOOM</span>
+            <h3>Sualkuchi Silk</h3>
+            <p>Explore Assam's celebrated silk weaving heritage.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
+        <article class="heritage-card heritage-majuli"
+          onclick="openHeritage('majuli')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>CULTURE</span>
+            <h3>Majuli</h3>
+            <p>Discover river island life, satras and cultural traditions.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
+        <article class="heritage-card heritage-sattriya"
+          onclick="openHeritage('sattriya')" tabindex="0" role="button">
+          <div class="heritage-content">
+            <span>CLASSICAL ART</span>
+            <h3>Sattriya</h3>
+            <p>Experience Assam's classical dance and spiritual heritage.</p>
+            <b>EXPLORE MORE →</b>
+          </div>
+        </article>
+
       </div>
-    </article>
+    </section>
 
-    <article class="heritage-card heritage-japi"
-      onclick="openHeritage('japi')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>CRAFT</span>
-        <h3>Assamese Japi</h3>
-        <p>Discover a beautiful symbol of traditional craftsmanship.</p>
-        <b>EXPLORE MORE →</b>
+    <!-- HERITAGE POPUP -->
+    <div class="heritage-modal" id="heritageModal" aria-hidden="true">
+      <div class="heritage-modal-content" role="dialog" aria-modal="true">
+
+        <button class="heritage-close" id="heritageClose" aria-label="Close">
+          &times;
+        </button>
+
+        <div class="heritage-modal-image" id="heritageModalImage"></div>
+
+        <div class="heritage-modal-body">
+          <span id="heritageModalCategory"></span>
+          <h2 id="heritageModalTitle"></h2>
+          <p id="heritageModalIntro"></p>
+          <div id="heritageModalDetails"></div>
+        </div>
+
       </div>
-    </article>
-
-    <article class="heritage-card heritage-silk"
-      onclick="openHeritage('silk')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>HANDLOOM</span>
-        <h3>Sualkuchi Silk</h3>
-        <p>Explore Assam's celebrated silk weaving heritage.</p>
-        <b>EXPLORE MORE →</b>
-      </div>
-    </article>
-
-    <article class="heritage-card heritage-majuli"
-      onclick="openHeritage('majuli')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>CULTURE</span>
-        <h3>Majuli</h3>
-        <p>Discover river island life, satras and cultural traditions.</p>
-        <b>EXPLORE MORE →</b>
-      </div>
-    </article>
-
-    <article class="heritage-card heritage-sattriya"
-      onclick="openHeritage('sattriya')" tabindex="0" role="button">
-      <div class="heritage-content">
-        <span>CLASSICAL ART</span>
-        <h3>Sattriya</h3>
-        <p>Experience Assam's classical dance and spiritual heritage.</p>
-        <b>EXPLORE MORE →</b>
-      </div>
-    </article>
-
-  </div>
-</section>
-<!-- END ASSAMESE HERITAGE -->
-
-<!-- HERITAGE ANALYSIS POPUP -->
-<div class="heritage-modal" id="heritageModal" aria-hidden="true">
-  <div class="heritage-modal-content" role="dialog" aria-modal="true">
-
-    <button class="heritage-close" id="heritageClose" aria-label="Close">&times;</button>
-
-    <div class="heritage-modal-image" id="heritageModalImage"></div>
-
-    <div class="heritage-modal-body">
-      <span id="heritageModalCategory"></span>
-      <h2 id="heritageModalTitle"></h2>
-      <p id="heritageModalIntro"></p>
-      <div id="heritageModalDetails"></div>
     </div>
-
-  </div>
-</div>
-<!-- END HERITAGE ANALYSIS POPUP -->
 
     <!-- SERVICES -->
     <section class="services-section section" id="services">
-
       <div class="section-heading">
         <p class="eyebrow">MORE THAN A TOUR</p>
         <h2>Travel services, <em>all in one place</em></h2>
@@ -471,12 +458,10 @@
       <a class="btn btn-gold" href="#booking">Start planning</a>
     </section>
 
-    <!-- ZUBEEN GARG TRIBUTE -->
+    <!-- TRIBUTE -->
     <section class="tribute-section" id="tribute">
-
       <div class="tribute-content">
         <p class="eyebrow">A TRIBUTE FROM ASSAM</p>
-
         <h2>Remembering <em>Zubeen Garg</em></h2>
 
         <p>
@@ -485,16 +470,12 @@
           to Assamese art and culture will continue to inspire generations.
         </p>
 
-        <span class="tribute-signature">
-          With respect and remembrance.
-        </span>
+        <span class="tribute-signature">With respect and remembrance.</span>
       </div>
-
     </section>
 
-    <!-- CUSTOMER REVIEWS / FEEDBACK -->
+    <!-- REVIEWS -->
     <section class="section reviews-section" id="reviews">
-
       <div class="section-heading">
         <p class="eyebrow">YOUR EXPERIENCE MATTERS</p>
         <h2>Share your <em>travel story</em></h2>
@@ -519,12 +500,10 @@
           Share Your Feedback ↗
         </a>
       </div>
-
     </section>
 
-    <!-- BOOKING SECTION -->
+    <!-- BOOKING -->
     <section class="booking-section section" id="booking">
-
       <div class="booking-intro">
         <p class="eyebrow">LET'S PLAN YOUR TRIP</p>
 
@@ -545,7 +524,6 @@
       </div>
 
       <form class="booking-form" id="bookingForm">
-
         <div class="form-title">
           <h3>Travel enquiry</h3>
           <span>NO OBLIGATION · QUICK RESPONSE</span>
@@ -558,7 +536,6 @@
         </label>
 
         <div class="form-row">
-
           <label>
             Mobile number
             <input name="mobile" type="tel" inputmode="numeric"
@@ -580,11 +557,9 @@
               <option>Other / Custom trip</option>
             </select>
           </label>
-
         </div>
 
         <div class="form-row">
-
           <label>
             Travel date
             <input name="date" type="date" required>
@@ -595,7 +570,6 @@
             <input name="guests" type="number"
               min="1" max="100" value="2" required>
           </label>
-
         </div>
 
         <label>
@@ -615,7 +589,6 @@
         </p>
 
         <p class="form-status" id="formStatus" aria-live="polite"></p>
-
       </form>
     </section>
 
@@ -623,7 +596,6 @@
 
   <!-- FOOTER -->
   <footer id="contact">
-
     <div class="footer-main">
 
       <div class="footer-brand">
@@ -644,20 +616,23 @@
       <div>
         <h4>Contact</h4>
         <p>Charaideo, Assam, India</p>
+
         <a href="tel:+919954706995">Call: 9954706995</a>
-        <a href="tel:+916003685502">Alternate: 6003685502</a>
-        <a href="mailto:mountaintourandtravelagency@gmail.com">
-          mountaintourandtravelagency@gmail.com
-        </a>
+
         <a href="https://wa.me/916002389420"
           target="_blank" rel="noopener">
           WhatsApp: +91 60023 89420
+        </a>
+
+        <a href="mailto:mountaintourandtravelagency@gmail.com">
+          mountaintourandtravelagency@gmail.com
         </a>
       </div>
 
       <div>
         <h4>For travel partners</h4>
         <p>Interested in B2B collaboration?</p>
+
         <a href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20am%20interested%20in%20B2B%20partnership."
           target="_blank" rel="noopener">
           Discuss a partnership ↗
@@ -673,7 +648,6 @@
       </span>
       <span>Made for memorable journeys.</span>
     </div>
-
   </footer>
 
   <!-- FLOATING WHATSAPP -->
@@ -684,7 +658,7 @@
     WhatsApp
   </a>
 
-  <!-- EXISTING BOOKING AND NAVIGATION SCRIPT -->
+  <!-- JAVASCRIPT -->
   <script src="script.js"></script>
 
 </body>

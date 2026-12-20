@@ -222,3 +222,24 @@ if (heroVideo) {
     heroVideo.play();
   });
 }
+
+// MTTA TWO VIDEO AUTO PLAY
+document.addEventListener("DOMContentLoaded", function () {
+  const video = document.querySelector(".hero-video");
+
+  if (!video) return;
+
+  const videos = [
+    "assam-hero-logo-bright.mp4",
+    "assam-hero.mp4"
+  ];
+
+  let current = 0;
+
+  video.addEventListener("ended", function () {
+    current = (current + 1) % videos.length;
+    video.src = videos[current];
+    video.load();
+    video.play().catch(error => console.log(error));
+  });
+});

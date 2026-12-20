@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,350 +8,35 @@
 <title>Arunachal Pradesh | Mountain Tour & Travel Agency</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
-
-:root {
-  --green:#10251c;
-  --green2:#1b3829;
-  --gold:#d4af62;
-  --cream:#f5f1e7;
-  --white:#ffffff;
-  --text:#26372d;
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html { scroll-behavior:smooth; }
-
-body {
-  font-family:'DM Sans',sans-serif;
-  background:#f7f6f1;
-  color:var(--text);
-  line-height:1.7;
-}
-
-a { text-decoration:none; }
-
-header {
-  background:var(--green);
-  color:white;
-  padding:14px 6%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
-  position:sticky;
-  top:0;
-  z-index:1000;
-  border-bottom:1px solid rgba(212,175,98,.4);
-}
-
-.brand {
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand img {
-  width:58px;
-  height:58px;
-  object-fit:contain;
-  border-radius:50%;
-  background:white;
-}
-
-.brand h2 {
-  font-family:'Playfair Display',serif;
-  color:var(--gold);
-  font-size:19px;
-}
-
-.brand small {
-  display:block;
-  color:#eee;
-  font-size:10px;
-  letter-spacing:2px;
-}
-
-nav {
-  display:flex;
-  flex-wrap:wrap;
-  gap:18px;
-}
-
-nav a {
-  color:white;
-  font-size:13px;
-  font-weight:600;
-}
-
-nav a:hover { color:var(--gold); }
-
-.hero {
-  min-height:570px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:80px 20px;
-  color:white;
-  background:
-    linear-gradient(rgba(5,20,13,.55),rgba(5,20,13,.75)),
-    url('Tawang-Arunachal-Pradesh1.webp') center/cover no-repeat;
-}
-
-.hero-content { max-width:850px; }
-
-.hero .eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:13px;
-  font-weight:700;
-}
-
-.hero h1 {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(40px,7vw,76px);
-  line-height:1.15;
-  margin:18px 0;
-}
-
-.hero p {
-  font-size:17px;
-  max-width:680px;
-  margin:0 auto 28px;
-}
-
-.btn {
-  display:inline-block;
-  background:var(--gold);
-  color:#17251b;
-  padding:13px 25px;
-  border-radius:4px;
-  font-weight:700;
-  margin:6px;
-}
-
-.btn-outline {
-  border:1px solid var(--gold);
-  color:white;
-  padding:12px 24px;
-  border-radius:4px;
-  display:inline-block;
-  margin:6px;
-}
-
-.btn:hover,.btn-outline:hover { opacity:.85; }
-
-.intro {
-  max-width:1100px;
-  margin:auto;
-  padding:65px 22px;
-  text-align:center;
-}
-
-.intro h2,.section-heading {
-  font-family:'Playfair Display',serif;
-  color:var(--green);
-  font-size:clamp(28px,4vw,42px);
-  margin-bottom:16px;
-}
-
-.intro p {
-  max-width:850px;
-  margin:auto;
-  color:#58645c;
-}
-
-.section {
-  padding:65px 6%;
-}
-
-.section.dark {
-  background:var(--green);
-  color:white;
-}
-
-.section.dark .section-heading { color:var(--gold); }
-
-.section-subtitle {
-  text-align:center;
-  max-width:750px;
-  margin:0 auto 35px;
-  color:#68736a;
-}
-
-.dark .section-subtitle { color:#d5ddd6; }
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:24px;
-  max-width:1250px;
-  margin:auto;
-}
-
-.place,.card {
-  background:white;
-  border-radius:10px;
-  overflow:hidden;
-  box-shadow:0 5px 22px rgba(0,0,0,.08);
-  transition:transform .25s ease;
-}
-
-.place:hover,.card:hover { transform:translateY(-5px); }
-
-.place-content,.card-content { padding:20px; }
-
-.place h3,.card h3 {
-  font-family:'Playfair Display',serif;
-  color:var(--green);
-  font-size:21px;
-  margin-bottom:8px;
-}
-
-.place p,.card p {
-  font-size:14px;
-  color:#637066;
-}
-
-.destination-photo {
-  display:block;
-  width:100%;
-  height:210px;
-  object-fit:cover;
-  background:#dce4dc;
-}
-
-.photo-credit {
-  display:block;
-  font-size:10px;
-  margin-top:10px;
-  color:#788278;
-}
-
-.photo-credit a { color:#527b5c; }
-
-.feature-list {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-  max-width:1150px;
-  margin:30px auto 0;
-}
-
-.feature {
-  border:1px solid rgba(212,175,98,.35);
-  border-radius:8px;
-  padding:22px;
-  background:rgba(255,255,255,.05);
-}
-
-.feature h3 {
-  color:var(--gold);
-  font-family:'Playfair Display',serif;
-  margin-bottom:8px;
-}
-
-.feature p {
-  font-size:14px;
-  color:#e1e7e1;
-}
-
-.gallery {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-  max-width:1200px;
-  margin:auto;
-}
-
-.gallery img {
-  width:100%;
-  height:230px;
-  object-fit:cover;
-  border-radius:8px;
-}
-
-.notice {
-  max-width:1050px;
-  margin:25px auto 0;
-  background:#fff8e8;
-  border-left:4px solid var(--gold);
-  padding:22px;
-  border-radius:5px;
-}
-
-.contact {
-  text-align:center;
-  padding:70px 20px;
-  background:#e9eee8;
-}
-
-.contact h2 {
-  font-family:'Playfair Display',serif;
-  color:var(--green);
-  font-size:36px;
-  margin-bottom:15px;
-}
-
-footer {
-  background:#09180f;
-  color:#dce4dc;
-  text-align:center;
-  padding:35px 20px;
-}
-
-footer strong { color:var(--gold); }
-
-footer p { font-size:13px; margin:7px; }
-
-.whatsapp-float {
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  z-index:2000;
-  background:#25D366;
-  color:white;
-  padding:13px 19px;
-  border-radius:40px;
-  font-weight:700;
-  box-shadow:0 4px 15px rgba(0,0,0,.25);
-}
-
-@media(max-width:700px) {
-  header { justify-content:center; }
-  nav { justify-content:center; gap:12px; }
-  nav a { font-size:11px; }
-  .hero { min-height:480px; }
-  .section { padding:48px 5%; }
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--forest:#0b2119;--forest2:#153b2b;--forest3:#204b37;--gold:#d8b56b;--gold2:#f0d99e;--cream:#f6f3ea;--paper:#fffdf7;--ink:#23352b;--muted:#68766c;--line:rgba(216,181,107,.28)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}a{text-decoration:none}img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:12px clamp(18px,5vw,76px);background:rgba(8,29,21,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 8px 28px #06160f30}
+.brand{display:flex;align-items:center;gap:13px;min-width:230px}.brand img{width:55px;height:55px;object-fit:contain;border-radius:50%;background:#fff;padding:3px}.brand h2{font-family:'Playfair Display',serif;color:var(--gold2);font-size:22px;letter-spacing:2px}.brand small{display:block;color:#e8e6dc;font-size:9px;letter-spacing:2px;font-weight:700}
+nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:clamp(10px,1.7vw,25px)}nav a{color:#f8f5eb;font-size:12px;font-weight:700;letter-spacing:.5px;transition:.2s}nav a:hover{color:var(--gold2)}
+.hero{min-height:min(780px,88vh);display:flex;align-items:center;justify-content:flex-start;padding:100px clamp(22px,9vw,140px);color:white;position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(4,19,13,.88) 0%,rgba(5,23,16,.62) 48%,rgba(5,23,16,.12) 100%),linear-gradient(0deg,rgba(4,19,13,.5),transparent 55%),url('Tawang-Arunachal-Pradesh1.webp') center/cover no-repeat,var(--forest)}.hero:after{content:'';position:absolute;z-index:-1;inset:18px;border:1px solid rgba(240,217,158,.35);pointer-events:none}.hero-content{max-width:760px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:4px;font-weight:800;text-transform:uppercase}.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,7vw,88px);line-height:1.04;margin:22px 0 20px;max-width:800px;text-shadow:0 5px 25px #0008}.hero p{font-size:clamp(15px,1.5vw,18px);color:#f2f0e8;max-width:610px;margin-bottom:30px}.btn,.btn-outline{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;margin:5px 8px 5px 0;border-radius:3px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;transition:.25s}.btn{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#15271d;box-shadow:0 8px 22px #0003}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px #0004}.btn-outline{border:1px solid var(--gold2);color:#fff;background:#ffffff0d}.btn-outline:hover{background:var(--gold);color:var(--forest)}
+.intro{padding:90px 22px 82px;text-align:center;max-width:1120px;margin:auto}.intro h2,.section-heading{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,48px);line-height:1.2;margin-bottom:16px;color:var(--forest)}.intro h2:after,.section-heading:after{content:'';display:block;width:58px;height:2px;background:var(--gold);margin:19px auto 0}.intro p{max-width:850px;margin:0 auto;color:var(--muted);font-size:16px}
+.section{padding:82px clamp(18px,5vw,76px);background:var(--paper)}.section.dark{background:radial-gradient(ellipse at top right,#244b37 0%,var(--forest) 58%);color:#f6f3ea}.section.dark .section-heading{color:#fff}.section.soft{background:linear-gradient(145deg,#f8f5eb,#e9eee5)}.section-subtitle{text-align:center;max-width:760px;margin:0 auto 38px;color:var(--muted);font-size:14px}.section.dark .section-subtitle{color:#d1d9d0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px;max-width:1250px;margin:0 auto}.place,.card{position:relative;overflow:hidden;min-height:290px;border-radius:7px;background:#173a2a;border:1px solid #d8b56b55;box-shadow:0 12px 30px #0b21191c;transition:transform .3s,box-shadow .3s}.place:hover,.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px #071b1233}.place img,.card img{width:100%;height:100%;min-height:290px;position:absolute;inset:0;object-fit:cover;transition:transform .55s}.place:hover img,.card:hover img{transform:scale(1.06)}.place:before,.card:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(4,19,13,.94) 0%,rgba(4,19,13,.45) 48%,rgba(4,19,13,.05) 100%)}.place-content,.card-content{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:25px;color:#fff}.place h3,.card h3{font-family:'Playfair Display',serif;color:var(--gold2);font-size:24px;margin-bottom:7px}.place p,.card p{font-size:13px;color:#f2f1e9;line-height:1.6}.photo-credit{position:absolute;z-index:3;right:10px;top:10px;padding:4px 8px;background:#06170fb8;border-radius:2px;font-size:9px;color:#fff}.photo-credit a{color:#fff}
+.feature-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1200px;margin:0 auto}.feature{padding:27px 23px;border:1px solid var(--line);border-radius:5px;background:linear-gradient(145deg,#ffffff0c,#ffffff03);min-height:170px}.feature h3{font-family:'Playfair Display',serif;color:var(--gold2);font-size:20px;margin-bottom:8px}.feature p{font-size:13px;color:#d6ded5}.section.soft .feature{background:#fff;border-color:#d9dfd4}.section.soft .feature h3{color:var(--forest)}.section.soft .feature p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;max-width:1200px;margin:0 auto}.gallery img{width:100%;height:340px;object-fit:cover;border-radius:6px;box-shadow:0 12px 30px #0b211925}.notice{max-width:1000px;margin:auto;padding:30px 34px;border-left:4px solid var(--gold);background:#fff;border-radius:4px;box-shadow:0 8px 25px #0b211910}.notice h3{font-family:'Playfair Display',serif;color:var(--forest);font-size:23px;margin-bottom:8px}.notice p{color:var(--muted);font-size:14px}
+.contact{text-align:center;padding:86px 22px;background:linear-gradient(135deg,#173d2c,#071b13);color:#fff;border-top:1px solid var(--line)}.contact h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);color:var(--gold2);margin-bottom:13px}.contact p{color:#e2e8df;margin:7px 0}.contact .btn{margin-top:20px}footer{text-align:center;background:#06160f;color:#cbd4ca;padding:35px 20px;font-size:12px;line-height:2}footer strong{color:var(--gold2);letter-spacing:1px}footer p:last-child{color:#8e9b90;margin-top:10px}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:999;background:#168b51;color:#fff;padding:14px 20px;border-radius:40px;font-size:12px;font-weight:800;letter-spacing:.3px;box-shadow:0 8px 25px #0004;border:1px solid #ffffff55}.whatsapp-float:hover{background:#0d6d3d;transform:translateY(-2px)}
+@media(max-width:900px){header{align-items:flex-start;flex-direction:column}.brand{min-width:0}nav{justify-content:flex-start;gap:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:650px;background-position:60% center}}
+@media(max-width:600px){header{padding:10px 16px}.brand img{width:46px;height:46px}.brand h2{font-size:19px}nav{gap:8px 13px}nav a{font-size:11px}.hero{min-height:610px;padding:75px 25px;background-position:58% center}.hero:after{inset:10px}.hero h1{font-size:49px}.hero p{font-size:14px}.section{padding:62px 17px}.intro{padding:65px 20px}.grid{grid-template-columns:1fr;gap:17px}.place,.card,.place img,.card img{min-height:280px}.feature-list{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery img{height:250px}.notice{padding:23px 20px}.whatsapp-float{right:12px;bottom:12px;padding:12px 16px}}
 </style>
 </head>
-
 <body>
 
 <header>
   <div class="brand">
     <img src="mtta-logo.png.jpeg" alt="MTTA Logo">
-    <div>
-      <h2>MTTA</h2>
-      <small>MOUNTAIN TOUR & TRAVEL AGENCY</small>
-    </div>
+    <div><h2>MTTA</h2><small>MOUNTAIN TOUR & TRAVEL AGENCY</small></div>
   </div>
-
   <nav>
-    <a href="#about">About</a>
-    <a href="#destinations">Destinations</a>
-    <a href="#monasteries">Monasteries</a>
-    <a href="#nature">Nature</a>
-    <a href="#circuits">Circuits</a>
-    <a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#destinations">Destinations</a>
+    <a href="#monasteries">Monasteries</a><a href="#nature">Nature</a>
+    <a href="#circuits">Circuits</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -360,475 +44,148 @@ footer p { font-size:13px; margin:7px; }
   <div class="hero-content">
     <div class="eyebrow">DISCOVER THE LAND OF THE DAWN-LIT MOUNTAINS</div>
     <h1>Explore Arunachal Pradesh</h1>
-    <p>
-      Discover magnificent mountains, peaceful monasteries,
-      breathtaking valleys, rivers and unforgettable Himalayan journeys.
-    </p>
+    <p>Discover magnificent mountains, peaceful monasteries, breathtaking valleys, rivers and unforgettable Himalayan journeys.</p>
     <a class="btn" href="#destinations">Explore Destinations</a>
-    <a class="btn-outline" href="https://wa.me/916002389420" target="_blank">Plan Your Journey</a>
+    <a class="btn-outline" href="https://wa.me/916002389420" target="_blank" rel="noopener">Plan Your Journey</a>
   </div>
 </section>
 
 <section class="intro" id="about">
   <h2>Welcome to Arunachal Pradesh</h2>
-  <p>
-    Arunachal Pradesh is a spectacular destination in Northeast India,
-    known for its Himalayan landscapes, rich tribal heritage,
-    Buddhist monasteries, beautiful valleys, rivers and diverse wildlife.
-    From the snow-covered mountains of Tawang to the green landscapes
-    of Ziro and the remote beauty of Mechuka, every journey offers
-    a unique experience.
-  </p>
+  <p>Arunachal Pradesh is a spectacular destination in Northeast India, known for its Himalayan landscapes, rich tribal heritage, Buddhist monasteries, beautiful valleys, rivers and diverse wildlife. From the snow-covered mountains of Tawang to the green landscapes of Ziro and the remote beauty of Mechuka, every journey offers a unique experience.</p>
 </section>
 
 <section class="section dark">
   <h2 class="section-heading" style="text-align:center">Discover the Beauty</h2>
-  <p class="section-subtitle">
-    Mountains, culture, adventure and unforgettable experiences.
-  </p>
-
+  <p class="section-subtitle">Mountains, culture, adventure and unforgettable experiences.</p>
   <div class="feature-list">
-    <div class="feature">
-      <h3>Himalayan Mountains</h3>
-      <p>Experience breathtaking mountain landscapes and scenic Himalayan routes.</p>
-    </div>
-    <div class="feature">
-      <h3>Rich Tribal Culture</h3>
-      <p>Discover the traditions, festivals, crafts and hospitality of local communities.</p>
-    </div>
-    <div class="feature">
-      <h3>Monastery Experiences</h3>
-      <p>Explore peaceful Buddhist monasteries and spiritual heritage.</p>
-    </div>
-    <div class="feature">
-      <h3>Nature & Adventure</h3>
-      <p>Enjoy rivers, valleys, waterfalls, wildlife and outdoor experiences.</p>
-    </div>
+    <div class="feature"><h3>Himalayan Mountains</h3><p>Experience breathtaking mountain landscapes and scenic Himalayan routes.</p></div>
+    <div class="feature"><h3>Rich Tribal Culture</h3><p>Discover the traditions, festivals, crafts and hospitality of local communities.</p></div>
+    <div class="feature"><h3>Monastery Experiences</h3><p>Explore peaceful Buddhist monasteries and spiritual heritage.</p></div>
+    <div class="feature"><h3>Nature & Adventure</h3><p>Enjoy rivers, valleys, waterfalls, wildlife and outdoor experiences.</p></div>
   </div>
 </section>
 
-<section class="section" id="destinations">
+<section class="section soft" id="destinations">
   <h2 class="section-heading" style="text-align:center">Top Destinations</h2>
-  <p class="section-subtitle">
-    Explore the most beautiful destinations of Arunachal Pradesh.
-  </p>
-
+  <p class="section-subtitle">Explore the most beautiful destinations of Arunachal Pradesh.</p>
   <div class="grid">
-    <article class="place">
-      <div class="place-content">
-        <h3>Tawang</h3>
-        <p>Famous for its magnificent monastery, mountain scenery, Sela Pass and Himalayan culture.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Bomdila</h3>
-        <p>A beautiful hill destination known for mountain views, monasteries and local culture.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Dirang</h3>
-        <p>A peaceful valley with rivers, orchards, traditional villages and mountain landscapes.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Ziro Valley</h3>
-        <p>Known for its green landscapes, Apatani culture, villages and music festivals.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Mechuka</h3>
-        <p>A remote Himalayan valley with beautiful rivers, wooden bridges and mountain views.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Itanagar</h3>
-        <p>The capital city, offering cultural attractions, historical sites and local markets.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Roing</h3>
-        <p>Explore the Dibang Valley region, lakes, forests and scenic landscapes.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Anini</h3>
-        <p>A remote mountain destination surrounded by spectacular landscapes and nature.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Pasighat</h3>
-        <p>Discover the Siang River, green hills and cultural experiences in East Siang.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Along (Aalo)</h3>
-        <p>A scenic destination known for river valleys, suspension bridges and local culture.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Khonsa</h3>
-        <p>Explore the beautiful landscapes and cultural heritage of the Tirap region.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Changlang</h3>
-        <p>A destination featuring forests, hills, local communities and natural beauty.</p>
-      </div>
-    </article>
+    <article class="place"><div class="place-content"><h3>Tawang</h3><p>Famous for its magnificent monastery, mountain scenery, Sela Pass and Himalayan culture.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Bomdila</h3><p>A beautiful hill destination known for mountain views, monasteries and local culture.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Dirang</h3><p>A peaceful valley with rivers, orchards, traditional villages and mountain landscapes.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Ziro Valley</h3><p>Known for its green landscapes, Apatani culture, villages and music festivals.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Mechuka</h3><p>A remote Himalayan valley with beautiful rivers, wooden bridges and mountain views.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Itanagar</h3><p>The capital city, offering cultural attractions, historical sites and local markets.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Roing</h3><p>Explore the Dibang Valley region, lakes, forests and scenic landscapes.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Anini</h3><p>A remote mountain destination surrounded by spectacular landscapes and nature.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Pasighat</h3><p>Discover the Siang River, green hills and cultural experiences in East Siang.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Along (Aalo)</h3><p>A scenic destination known for river valleys, suspension bridges and local culture.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Khonsa</h3><p>Explore the beautiful landscapes and cultural heritage of the Tirap region.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Changlang</h3><p>A destination featuring forests, hills, local communities and natural beauty.</p></div></article>
   </div>
 </section>
 
 <section class="section dark" id="monasteries">
   <h2 class="section-heading" style="text-align:center">Monasteries & Heritage</h2>
-  <p class="section-subtitle">
-    Discover the spiritual and cultural heritage of Arunachal Pradesh.
-  </p>
-
+  <p class="section-subtitle">Discover the spiritual and cultural heritage of Arunachal Pradesh.</p>
   <div class="grid">
-    <article class="card">
-      <div class="card-content">
-        <h3>Tawang Monastery</h3>
-        <p>One of the most important Buddhist monasteries in India, overlooking the beautiful Tawang region.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Urgelling Monastery</h3>
-        <p>A historic monastery associated with the birthplace of the Sixth Dalai Lama.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Gorsam Chorten</h3>
-        <p>A sacred Buddhist monument in the Zemithang region.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Bomdila Monastery</h3>
-        <p>A peaceful Buddhist centre offering cultural and spiritual experiences.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Golden Pagoda</h3>
-        <p>A beautiful Buddhist temple complex at Namsai, known for its golden architecture.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Thupsung Dhargye Ling</h3>
-        <p>A prominent Buddhist learning and cultural centre in Dirang.</p>
-      </div>
-    </article>
+    <article class="card"><div class="card-content"><h3>Tawang Monastery</h3><p>One of the most important Buddhist monasteries in India, overlooking the beautiful Tawang region.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Urgelling Monastery</h3><p>A historic monastery associated with the birthplace of the Sixth Dalai Lama.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Gorsam Chorten</h3><p>A sacred Buddhist monument in the Zemithang region.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Bomdila Monastery</h3><p>A peaceful Buddhist centre offering cultural and spiritual experiences.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Golden Pagoda</h3><p>A beautiful Buddhist temple complex at Namsai, known for its golden architecture.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Thupsung Dhargye Ling</h3><p>A prominent Buddhist learning and cultural centre in Dirang.</p></div></article>
   </div>
 </section>
 
-<section class="section" id="nature">
+<section class="section soft" id="nature">
   <h2 class="section-heading" style="text-align:center">Rivers, Lakes & Valleys</h2>
-  <p class="section-subtitle">
-    Experience the natural beauty of the Eastern Himalayas.
-  </p>
-
+  <p class="section-subtitle">Experience the natural beauty of the Eastern Himalayas.</p>
   <div class="grid">
-    <article class="place">
-      <div class="place-content">
-        <h3>Sela Lake</h3>
-        <p>A high-altitude lake surrounded by dramatic Himalayan mountain scenery near Sela Pass.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Sangestar Tso</h3>
-        <p>A spectacular high-altitude lake in the Tawang region, also known as Madhuri Lake.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Ganga Lake</h3>
-        <p>A scenic lake near Itanagar surrounded by green hills and forests.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Siang River</h3>
-        <p>A major river system flowing through the beautiful landscapes of Arunachal Pradesh.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Subansiri River</h3>
-        <p>A beautiful river valley known for its scenic landscapes and natural surroundings.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Lohit River</h3>
-        <p>A spectacular river flowing through eastern Arunachal Pradesh.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Dibang Valley</h3>
-        <p>A remote region featuring forests, rivers, mountains and remarkable biodiversity.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Ziro Valley</h3>
-        <p>A beautiful valley famous for its landscapes and Apatani cultural heritage.</p>
-      </div>
-    </article>
+    <article class="place"><div class="place-content"><h3>Sela Lake</h3><p>A high-altitude lake surrounded by dramatic Himalayan mountain scenery near Sela Pass.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Sangestar Tso</h3><p>A spectacular high-altitude lake in the Tawang region, also known as Madhuri Lake.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Ganga Lake</h3><p>A scenic lake near Itanagar surrounded by green hills and forests.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Siang River</h3><p>A major river system flowing through the beautiful landscapes of Arunachal Pradesh.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Subansiri River</h3><p>A beautiful river valley known for its scenic landscapes and natural surroundings.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Lohit River</h3><p>A spectacular river flowing through eastern Arunachal Pradesh.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Dibang Valley</h3><p>A remote region featuring forests, rivers, mountains and remarkable biodiversity.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Ziro Valley</h3><p>A beautiful valley famous for its landscapes and Apatani cultural heritage.</p></div></article>
   </div>
 </section>
 
 <section class="section dark">
   <h2 class="section-heading" style="text-align:center">Waterfalls & Mountain Passes</h2>
-  <p class="section-subtitle">
-    Discover beautiful mountain routes and natural attractions.
-  </p>
-
+  <p class="section-subtitle">Discover beautiful mountain routes and natural attractions.</p>
   <div class="grid">
-    <article class="card">
-      <div class="card-content">
-        <h3>Nuranang Waterfall</h3>
-        <p>A spectacular waterfall near Jang in the Tawang region.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Sela Pass</h3>
-        <p>A famous high-altitude mountain pass connecting the Dirang and Tawang regions.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Bum La Pass</h3>
-        <p>A high-altitude border pass near Tawang. Special permits and local regulations apply.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Jung Region</h3>
-        <p>A scenic mountain area known for waterfalls and beautiful natural surroundings.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Mayodia Pass</h3>
-        <p>A mountain pass near Roing known for winter scenery and beautiful landscapes.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-content">
-        <h3>Hapoli</h3>
-        <p>A gateway to the beautiful Ziro Valley and surrounding villages.</p>
-      </div>
-    </article>
+    <article class="card"><div class="card-content"><h3>Nuranang Waterfall</h3><p>A spectacular waterfall near Jang in the Tawang region.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Sela Pass</h3><p>A famous high-altitude mountain pass connecting the Dirang and Tawang regions.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Bum La Pass</h3><p>A high-altitude border pass near Tawang. Special permits and local regulations apply.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Jung Region</h3><p>A scenic mountain area known for waterfalls and beautiful natural surroundings.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Mayodia Pass</h3><p>A mountain pass near Roing known for winter scenery and beautiful landscapes.</p></div></article>
+    <article class="card"><div class="card-content"><h3>Hapoli</h3><p>A gateway to the beautiful Ziro Valley and surrounding villages.</p></div></article>
   </div>
 </section>
 
-<section class="section" id="wildlife">
+<section class="section soft" id="wildlife">
   <h2 class="section-heading" style="text-align:center">Wildlife & Nature</h2>
-  <p class="section-subtitle">
-    Explore the forests and biodiversity of Arunachal Pradesh.
-  </p>
-
+  <p class="section-subtitle">Explore the forests and biodiversity of Arunachal Pradesh.</p>
   <div class="grid">
-    <article class="place">
-      <div class="place-content">
-        <h3>Namdapha National Park</h3>
-        <p>A remarkable protected area known for its rich biodiversity and forest ecosystems.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Pakke Tiger Reserve</h3>
-        <p>A protected forest landscape famous for hornbills and wildlife conservation.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Eaglenest Wildlife Sanctuary</h3>
-        <p>A renowned birdwatching destination with exceptional Himalayan biodiversity.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Mehao Wildlife Sanctuary</h3>
-        <p>A forest and wildlife destination in the Lower Dibang Valley region.</p>
-      </div>
-    </article>
+    <article class="place"><div class="place-content"><h3>Namdapha National Park</h3><p>A remarkable protected area known for its rich biodiversity and forest ecosystems.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Pakke Tiger Reserve</h3><p>A protected forest landscape famous for hornbills and wildlife conservation.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Eaglenest Wildlife Sanctuary</h3><p>A renowned birdwatching destination with exceptional Himalayan biodiversity.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Mehao Wildlife Sanctuary</h3><p>A forest and wildlife destination in the Lower Dibang Valley region.</p></div></article>
   </div>
 </section>
 
 <section class="section dark" id="culture">
   <h2 class="section-heading" style="text-align:center">Culture & Festivals</h2>
-  <p class="section-subtitle">
-    Experience the traditions and celebrations of Arunachal Pradesh.
-  </p>
-
+  <p class="section-subtitle">Experience the traditions and celebrations of Arunachal Pradesh.</p>
   <div class="feature-list">
-    <div class="feature">
-      <h3>Losar Festival</h3>
-      <p>A traditional Tibetan Buddhist New Year celebration observed in parts of the region.</p>
-    </div>
-    <div class="feature">
-      <h3>Siang River Festival</h3>
-      <p>A cultural and tourism celebration associated with the Siang region.</p>
-    </div>
-    <div class="feature">
-      <h3>Nyokum</h3>
-      <p>A major traditional festival of the Nyishi community.</p>
-    </div>
-    <div class="feature">
-      <h3>Solung</h3>
-      <p>An important agricultural festival celebrated by the Adi community.</p>
-    </div>
-    <div class="feature">
-      <h3>Myoko</h3>
-      <p>A traditional community festival of the Apatani people.</p>
-    </div>
-    <div class="feature">
-      <h3>Dree Festival</h3>
-      <p>A major agricultural festival celebrated in the Ziro Valley.</p>
-    </div>
+    <div class="feature"><h3>Losar Festival</h3><p>A traditional Tibetan Buddhist New Year celebration observed in parts of the region.</p></div>
+    <div class="feature"><h3>Siang River Festival</h3><p>A cultural and tourism celebration associated with the Siang region.</p></div>
+    <div class="feature"><h3>Nyokum</h3><p>A major traditional festival of the Nyishi community.</p></div>
+    <div class="feature"><h3>Solung</h3><p>An important agricultural festival celebrated by the Adi community.</p></div>
+    <div class="feature"><h3>Myoko</h3><p>A traditional community festival of the Apatani people.</p></div>
+    <div class="feature"><h3>Dree Festival</h3><p>A major agricultural festival celebrated in the Ziro Valley.</p></div>
   </div>
 </section>
 
-<section class="section" id="circuits">
+<section class="section soft" id="circuits">
   <h2 class="section-heading" style="text-align:center">Popular Travel Circuits</h2>
-  <p class="section-subtitle">
-    Suggested routes for exploring different regions of Arunachal Pradesh.
-    Actual travel time depends on road and weather conditions.
-  </p>
-
+  <p class="section-subtitle">Suggested routes for exploring different regions of Arunachal Pradesh. Actual travel time depends on road and weather conditions.</p>
   <div class="grid">
-    <article class="place">
-      <div class="place-content">
-        <h3>Tawang Circuit</h3>
-        <p>Guwahati – Bhalukpong – Bomdila – Dirang – Tawang – Sela Pass – Guwahati.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Ziro Circuit</h3>
-        <p>Itanagar – Ziro – Hapoli – Apatani Villages – Itanagar.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Mechuka Circuit</h3>
-        <p>Along – Mechuka – Samten Yongcha Monastery – Local Villages.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Dibang Valley Circuit</h3>
-        <p>Roing – Mayodia – Anini – Dibang Valley.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Eastern Arunachal Circuit</h3>
-        <p>Tezu – Namsai – Golden Pagoda – Wakro – Lohit region.</p>
-      </div>
-    </article>
-
-    <article class="place">
-      <div class="place-content">
-        <h3>Siang Circuit</h3>
-        <p>Pasighat – Along – Yingkiong – Siang River region.</p>
-      </div>
-    </article>
+    <article class="place"><div class="place-content"><h3>Tawang Circuit</h3><p>Guwahati – Bhalukpong – Bomdila – Dirang – Tawang – Sela Pass – Guwahati.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Ziro Circuit</h3><p>Itanagar – Ziro – Hapoli – Apatani Villages – Itanagar.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Mechuka Circuit</h3><p>Along – Mechuka – Samten Yongcha Monastery – Local Villages.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Dibang Valley Circuit</h3><p>Roing – Mayodia – Anini – Dibang Valley.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Eastern Arunachal Circuit</h3><p>Tezu – Namsai – Golden Pagoda – Wakro – Lohit region.</p></div></article>
+    <article class="place"><div class="place-content"><h3>Siang Circuit</h3><p>Pasighat – Along – Yingkiong – Siang River region.</p></div></article>
   </div>
 </section>
 
 <section class="section">
   <h2 class="section-heading" style="text-align:center">Arunachal Photo Gallery</h2>
-  <p class="section-subtitle">
-    A glimpse of the mountains, valleys and natural beauty of Arunachal Pradesh.
-  </p>
-
+  <p class="section-subtitle">A glimpse of the mountains, valleys and natural beauty of Arunachal Pradesh.</p>
   <div class="gallery">
     <img src="Tawang-Arunachal-Pradesh1.webp" alt="Arunachal Pradesh mountain scenery" loading="lazy">
     <img src="ASSAM.jpg" alt="Northeast India landscape" loading="lazy">
   </div>
 </section>
 
-<section class="section">
+<section class="section soft">
   <h2 class="section-heading" style="text-align:center">Travel Information</h2>
-
   <div class="notice">
     <h3>Important Travel Advisory</h3>
-    <p>
-      Visitors should check current entry requirements, Inner Line Permit
-      (ILP) rules, road conditions and local restrictions before travelling.
-      Certain border and protected areas may require additional permissions.
-      Weather conditions can affect mountain roads, especially during winter
-      and the monsoon season.
-    </p>
+    <p>Visitors should check current entry requirements, Inner Line Permit (ILP) rules, road conditions and local restrictions before travelling. Certain border and protected areas may require additional permissions. Weather conditions can affect mountain roads, especially during winter and the monsoon season.</p>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <h2>Explore Arunachal Pradesh with MTTA</h2>
-  <p>
-    Let Mountain Tour & Travel Agency help you plan your next
-    Northeast India journey.
-  </p>
+  <p>Let Mountain Tour & Travel Agency help you plan your next Northeast India journey.</p>
   <p><strong>Three Brothers, One Dream – One Journey</strong></p>
   <p>Your Journey, Our Passion.</p>
-
-  <a class="btn" href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20plan%20an%20Arunachal%20Pradesh%20tour." target="_blank">
-    Enquire on WhatsApp
-  </a>
+  <a class="btn" href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20want%20to%20plan%20an%20Arunachal%20Pradesh%20tour." target="_blank" rel="noopener">Enquire on WhatsApp</a>
 </section>
 
 <footer>
@@ -841,12 +198,7 @@ footer p { font-size:13px; margin:7px; }
   <p>© 2026 Mountain Tour & Travel Agency. All Rights Reserved.</p>
 </footer>
 
-<a class="whatsapp-float"
-   href="https://wa.me/916002389420"
-   target="_blank"
-   aria-label="Chat with MTTA on WhatsApp">
-   WhatsApp Booking
-</a>
+<a class="whatsapp-float" href="https://wa.me/916002389420" target="_blank" rel="noopener" aria-label="Chat with MTTA on WhatsApp">WhatsApp Booking</a>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
@@ -861,9 +213,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const name = heading.textContent.trim();
     const img = document.createElement("img");
     img.className = "destination-photo";
-    img.alt = name + " Arunachal Pradesh";
+    img.alt = name + " - Arunachal Pradesh";
     img.loading = "lazy";
-
     card.insertBefore(img, card.firstChild);
 
     try {
@@ -876,7 +227,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "&iiurlwidth=900&format=json&origin=*";
 
       const response = await fetch(api);
-      if (!response.ok) throw new Error("Request failed");
+      if (!response.ok) throw new Error("Photo request failed");
 
       const data = await response.json();
       const pages = data.query && data.query.pages;
@@ -884,15 +235,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const files = Object.values(pages);
       const photo = files.find(file =>
-        file.imageinfo &&
-        file.imageinfo[0] &&
-        file.imageinfo[0].thumburl
+        file.imageinfo && file.imageinfo[0] && file.imageinfo[0].thumburl
       );
-
       if (!photo) throw new Error("No usable image");
 
       img.src = photo.imageinfo[0].thumburl;
-
       const credit = document.createElement("small");
       credit.className = "photo-credit";
       const link = document.createElement("a");
@@ -905,7 +252,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     } catch (error) {
       img.remove();
-
       const credit = document.createElement("small");
       credit.className = "photo-credit";
       const link = document.createElement("a");
@@ -924,6 +270,5 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-
 </body>
 </html>

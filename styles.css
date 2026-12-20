@@ -473,6 +473,7 @@ section {
   font-weight: 700;
 }
 
+
 /* PACKAGES */
 
 .packages-section {
@@ -509,17 +510,58 @@ section {
 }
 
 .package-tawang {
-  background-image: url('tawang-package.jpg');
+  background-image: url('Tawang-Arunachal-Pradesh1.webp');
 }
 
 .package-meghalaya {
-  background-image: url('meghalaya-package.jpg');
+  background-image: url('Living_Roots_Bridge.jpg');
 }
 
 .package-kaziranga {
-  background-image: url('kaziranga-package.jpg');
+  background-image: url('elephants-playing-in-kaziranga-national-park.jpg');
 }
 
+.package-info {
+  padding: 27px;
+}
+
+.package-type {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.package-info h3 {
+  font: 600 25px 'Playfair Display',serif;
+  margin: 10px 0;
+}
+
+.package-info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.package-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+
+.package-bottom span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.package-bottom a {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
 .package-info {
   padding: 27px;
 }

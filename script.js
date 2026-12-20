@@ -1,42 +1,65 @@
 
-// =====================================
-// MTTA WEBSITE - JAVASCRIPT
-// Mountain Tour & Travel Agency
-// =====================================
+/* ============================================
+   MOUNTAIN TOUR & TRAVEL AGENCY (MTTA)
+   COMPLETE WEBSITE JAVASCRIPT
+   ============================================ */
 
-// MOBILE NAVIGATION
+
+/* ============================================
+   1. MOBILE NAVIGATION
+   ============================================ */
+
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
 
 if (menuToggle && mainNav) {
+
   menuToggle.addEventListener("click", () => {
+
     const isOpen = mainNav.classList.toggle("open");
 
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.textContent = isOpen ? "×" : "☰";
+
   });
 
   mainNav.querySelectorAll("a").forEach(link => {
+
     link.addEventListener("click", () => {
+
       mainNav.classList.remove("open");
+
       menuToggle.setAttribute("aria-expanded", "false");
       menuToggle.textContent = "☰";
+
     });
+
   });
+
 }
 
-// AUTOMATIC COPYRIGHT YEAR
+
+/* ============================================
+   2. AUTOMATIC COPYRIGHT YEAR
+   ============================================ */
+
 const year = document.getElementById("currentYear");
 
 if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-// WHATSAPP BOOKING ENQUIRY
+
+/* ============================================
+   3. WHATSAPP BOOKING ENQUIRY
+   ============================================ */
+
 const bookingForm = document.getElementById("bookingForm");
 
 if (bookingForm) {
+
   bookingForm.addEventListener("submit", event => {
+
     event.preventDefault();
 
     if (!bookingForm.reportValidity()) return;
@@ -54,6 +77,7 @@ if (bookingForm) {
     const customerMessage = data.get("message") || "Not provided";
 
     const message = [
+
       "NEW TRAVEL ENQUIRY — MTTA",
       "--------------------------------",
       "Enquiry Reference: " + bookingRef,
@@ -66,14 +90,17 @@ if (bookingForm) {
       "--------------------------------",
       "Mountain Tour & Travel Agency",
       "Three Brothers, One Dream – One Journey"
+
     ].join("\n");
 
     const status = document.getElementById("formStatus");
 
     if (status) {
+
       status.textContent =
         "Your enquiry reference is " + bookingRef +
         ". Please send your enquiry through WhatsApp.";
+
     }
 
     const whatsappUrl =
@@ -81,12 +108,18 @@ if (bookingForm) {
       encodeURIComponent(message);
 
     window.open(whatsappUrl, "_blank");
+
   });
+
 }
 
-/* MTTA ASSAMESE HERITAGE DETAILS */
+
+/* ============================================
+   4. ASSAMESE HERITAGE DETAILS
+   ============================================ */
 
 const heritageData = {
+
   bihu: {
     category: "FESTIVAL",
     title: "Bihu – Festival of Assam",
@@ -99,6 +132,7 @@ const heritageData = {
       ["Cultural Importance", "Bihu brings communities together and celebrates Assamese identity, joy and nature."]
     ]
   },
+
   gamosa: {
     category: "TRADITION",
     title: "Gamosa – Symbol of Respect",
@@ -111,6 +145,7 @@ const heritageData = {
       ["Identity", "It represents the warmth, dignity and cultural heritage of Assam."]
     ]
   },
+
   japi: {
     category: "CRAFT",
     title: "Assamese Japi – Traditional Craft",
@@ -123,6 +158,7 @@ const heritageData = {
       ["Culture", "The Japi is used in traditional settings, cultural displays and celebrations."]
     ]
   },
+
   silk: {
     category: "HANDLOOM",
     title: "Sualkuchi Silk – Pride of Assam",
@@ -135,6 +171,7 @@ const heritageData = {
       ["Cultural Importance", "Assamese silk is valued for its beauty, craftsmanship and cultural significance."]
     ]
   },
+
   majuli: {
     category: "CULTURE",
     title: "Majuli – Cultural River Island",
@@ -147,6 +184,7 @@ const heritageData = {
       ["Travel Experience", "Visitors can explore river landscapes, villages, satras and local culture."]
     ]
   },
+
   sattriya: {
     category: "CLASSICAL ART",
     title: "Sattriya – Classical Dance of Assam",
@@ -159,24 +197,41 @@ const heritageData = {
       ["Importance", "Sattriya is recognised as one of India's classical dance forms and represents Assam's spiritual heritage."]
     ]
   }
+
 };
 
+
+/* ============================================
+   5. OPEN HERITAGE POPUP
+   ============================================ */
+
 function openHeritage(key) {
+
   const item = heritageData[key];
+
   if (!item) return;
 
   const modal = document.getElementById("heritageModal");
+
   if (!modal) {
     alert("Heritage popup HTML has not been added yet.");
     return;
   }
 
-  document.getElementById("heritageModalCategory").textContent = item.category;
-  document.getElementById("heritageModalTitle").textContent = item.title;
-  document.getElementById("heritageModalIntro").textContent = item.intro;
+  document.getElementById("heritageModalCategory").textContent =
+    item.category;
+
+  document.getElementById("heritageModalTitle").textContent =
+    item.title;
+
+  document.getElementById("heritageModalIntro").textContent =
+    item.intro;
 
   const image = document.getElementById("heritageModalImage");
-  image.style.backgroundImage = `url("${item.image}")`;
+
+  if (image) {
+    image.style.backgroundImage = `url("${item.image}")`;
+  }
 
   document.getElementById("heritageModalDetails").innerHTML =
     item.details.map(detail =>
@@ -185,26 +240,50 @@ function openHeritage(key) {
 
   modal.classList.add("active");
   modal.setAttribute("aria-hidden", "false");
+
 }
+
+
+/* ============================================
+   6. CLOSE HERITAGE POPUP
+   ============================================ */
 
 function closeHeritage() {
+
   const modal = document.getElementById("heritageModal");
+
   if (!modal) return;
+
   modal.classList.remove("active");
   modal.setAttribute("aria-hidden", "true");
+
 }
 
-document.getElementById("heritageClose")?.addEventListener("click", closeHeritage);
+document.getElementById("heritageClose")
+  ?.addEventListener("click", closeHeritage);
 
-document.getElementById("heritageModal")?.addEventListener("click", event => {
-  if (event.target.id === "heritageModal") closeHeritage();
-});
+document.getElementById("heritageModal")
+  ?.addEventListener("click", event => {
+
+    if (event.target.id === "heritageModal") {
+      closeHeritage();
+    }
+
+  });
 
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape") closeHeritage();
+
+  if (event.key === "Escape") {
+    closeHeritage();
+  }
+
 });
 
-// MTTA TWO VIDEO SLIDESHOW
+
+/* ============================================
+   7. MTTA TWO VIDEO AUTOMATIC SLIDESHOW
+   ============================================ */
+
 const heroVideo = document.getElementById("heroVideo");
 
 const heroVideos = [
@@ -215,31 +294,31 @@ const heroVideos = [
 let videoIndex = 0;
 
 if (heroVideo) {
-  heroVideo.addEventListener("ended", function () {
+
+  // Start first video
+  heroVideo.src = heroVideos[videoIndex];
+  heroVideo.load();
+
+  // Play next video when current video ends
+  heroVideo.addEventListener("ended", () => {
+
     videoIndex = (videoIndex + 1) % heroVideos.length;
+
     heroVideo.src = heroVideos[videoIndex];
+
     heroVideo.load();
-    heroVideo.play();
+
+    heroVideo.play().catch(error => {
+
+      console.log("MTTA video playback error:", error);
+
+    });
+
   });
+
 }
 
-// MTTA TWO VIDEO AUTO PLAY
-document.addEventListener("DOMContentLoaded", function () {
-  const video = document.querySelector(".hero-video");
 
-  if (!video) return;
-
-  const videos = [
-    "assam-hero-logo-bright.mp4",
-    "assam-hero.mp4"
-  ];
-
-  let current = 0;
-
-  video.addEventListener("ended", function () {
-    current = (current + 1) % videos.length;
-    video.src = videos[current];
-    video.load();
-    video.play().catch(error => console.log(error));
-  });
-});
+/* ============================================
+   END OF MTTA WEBSITE JAVASCRIPT
+   ============================================ */

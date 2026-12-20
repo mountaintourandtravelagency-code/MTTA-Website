@@ -7,7 +7,40 @@
 
 <title>Explore Arunachal Pradesh | MTTA</title>
 <meta name="description" content="Explore Arunachal Pradesh with MTTA. Discover tourist places, Buddhist monasteries, rivers, lakes, waterfalls, wildlife, culture and heritage.">
+/* AUTOMATIC DESTINATION PHOTO GALLERY */
+.place,
+.card{
+  overflow:hidden;
+  border-radius:10px;
+}
 
+.place .destination-photo,
+.card .destination-photo{
+  display:block;
+  width:calc(100% + 40px);
+  max-width:none;
+  height:210px;
+  margin:-20px -20px 18px;
+  object-fit:cover;
+  background:#20382b;
+}
+
+.card .destination-photo{
+  width:calc(100% + 48px);
+  margin:-24px -24px 18px;
+}
+
+.photo-credit{
+  display:block;
+  font-size:10px;
+  color:#c5b27e;
+  margin-top:8px;
+}
+
+.photo-credit a{
+  text-decoration:underline;
+  color:#d4af62;
+}
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 
@@ -293,7 +326,82 @@ nav{gap:12px}
 }
 </style>
 </head>
+<script>
+const photoNames = [
+"Tawang Arunachal Pradesh",
+"Sela Pass Arunachal Pradesh",
+"Bumla Pass Tawang",
+"Madhuri Lake Arunachal Pradesh",
+"PTSO Lake Tawang",
+"Nuranang Waterfall",
+"Dirang Arunachal Pradesh",
+"Sangti Valley Arunachal Pradesh",
+"Bomdila Monastery",
+"Mandala Top Arunachal Pradesh",
+"Ziro Valley Arunachal Pradesh",
+"Hong Village Ziro",
+"Talley Valley Arunachal Pradesh",
+"Mechuka Arunachal Pradesh",
+"Samten Yongcha Monastery",
+"Pasighat Siang River",
+"Roing Arunachal Pradesh",
+"Mayudia Pass Arunachal Pradesh",
+"Anini Dibang Valley",
+"Mehao Lake Arunachal Pradesh",
+"Tezu Arunachal Pradesh",
+"Parshuram Kund Arunachal Pradesh",
+"Walong Arunachal Pradesh",
+"Dong Valley Arunachal Pradesh",
+"Kibithoo Arunachal Pradesh",
+"Namdapha National Park",
+"Golden Pagoda Namsai",
+"Itanagar Ganga Lake",
+"Ita Fort Arunachal Pradesh",
+"Pakke Tiger Reserve Arunachal Pradesh",
+"Eaglenest Wildlife Sanctuary"
+];
 
+function addDestinationPhotos(){
+  const cards = document.querySelectorAll(".place, .card");
+
+  cards.forEach((card, index) => {
+    if(card.querySelector(".destination-photo")) return;
+
+    const heading = card.querySelector("h3");
+    if(!heading) return;
+
+    const placeName = heading.textContent.trim();
+    const searchName = photoNames.find(name =>
+      name.toLowerCase().includes(placeName.toLowerCase())
+    ) || placeName + " Arunachal Pradesh";
+
+    const image = document.createElement("img");
+    image.className = "destination-photo";
+    image.alt = placeName + " Arunachal Pradesh";
+    image.loading = "lazy";
+
+    const query = encodeURIComponent(searchName);
+    image.src = "https://commons.wikimedia.org/w/index.php?search=" +
+      query + "&title=Special:MediaSearch&type=image";
+
+    image.onerror = function(){
+      this.style.display = "none";
+    };
+
+    card.insertBefore(image, card.firstChild);
+
+    const credit = document.createElement("small");
+    credit.className = "photo-credit";
+    credit.innerHTML =
+      'Find photos: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=' +
+      query + '">Wikimedia Commons</a>';
+
+    card.appendChild(credit);
+  });
+}
+
+document.addEventListener("DOMContentLoaded", addDestinationPhotos);
+</script>
 <body>
 
 <header>

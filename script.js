@@ -1,11 +1,17 @@
 
+// =====================================
+// MTTA WEBSITE - JAVASCRIPT
+// Mountain Tour & Travel Agency
+// =====================================
+
+// MOBILE NAVIGATION
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
 
-// Mobile Navigation
 if (menuToggle && mainNav) {
   menuToggle.addEventListener("click", () => {
     const isOpen = mainNav.classList.toggle("open");
+
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.textContent = isOpen ? "×" : "☰";
   });
@@ -19,13 +25,14 @@ if (menuToggle && mainNav) {
   });
 }
 
-// Current Year
+// AUTOMATIC COPYRIGHT YEAR
 const year = document.getElementById("currentYear");
+
 if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-// WhatsApp Booking Enquiry
+// WHATSAPP BOOKING ENQUIRY
 const bookingForm = document.getElementById("bookingForm");
 
 if (bookingForm) {
@@ -39,15 +46,26 @@ if (bookingForm) {
     const bookingRef =
       "MTTA-" + Date.now().toString().slice(-8);
 
+    const customerName = data.get("name") || "";
+    const mobile = data.get("mobile") || "";
+    const destination = data.get("destination") || "";
+    const travelDate = data.get("date") || "";
+    const guests = data.get("guests") || "";
+    const customerMessage = data.get("message") || "Not provided";
+
     const message = [
       "NEW TRAVEL ENQUIRY — MTTA",
+      "--------------------------------",
       "Enquiry Reference: " + bookingRef,
-      "Name: " + (data.get("name") || ""),
-      "Mobile: " + (data.get("mobile") || ""),
-      "Destination: " + (data.get("destination") || ""),
-      "Travel Date: " + (data.get("date") || ""),
-      "Travellers: " + (data.get("guests") || ""),
-      "Message: " + (data.get("message") || "Not provided")
+      "Customer Name: " + customerName,
+      "Mobile Number: " + mobile,
+      "Destination: " + destination,
+      "Travel Date: " + travelDate,
+      "Number of Travellers: " + guests,
+      "Additional Message: " + customerMessage,
+      "--------------------------------",
+      "Mountain Tour & Travel Agency",
+      "Three Brothers, One Dream – One Journey"
     ].join("\n");
 
     const status = document.getElementById("formStatus");

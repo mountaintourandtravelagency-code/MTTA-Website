@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Meghalaya Tour Package ₹14,999 PP | MTTA</title>
-<meta name="description" content="Explore Meghalaya with MTTA. Visit Shillong, Cherrapunji, Dawki, Living Root Bridge and beautiful waterfalls. Tour package starting at ₹14,999 per person.">
-<meta name="keywords" content="Meghalaya Tour Package, Shillong Tour, Cherrapunji, Dawki, MTTA, Northeast India Tour">
+<meta name="description" content="Explore Meghalaya with Mountain Tour & Travel Agency. Visit Shillong, Cherrapunji, Dawki, Living Root Bridge and beautiful waterfalls. Package ₹14,999 per person.">
+<meta name="keywords" content="Meghalaya Tour Package, Shillong Tour, Cherrapunji, Dawki, Living Root Bridge, MTTA">
 
 <style>
 *{
@@ -24,8 +24,10 @@ body{
   line-height:1.7;
 }
 
+/* HEADER */
+
 header{
-  padding:18px 7%;
+  padding:12px 7%;
   display:flex;
   justify-content:space-between;
   align-items:center;
@@ -34,17 +36,19 @@ header{
 }
 
 .logo{
-  font-size:25px;
-  font-weight:bold;
-  color:#d9bd79;
-  letter-spacing:3px;
+  display:flex;
+  align-items:center;
+  text-decoration:none;
 }
 
-.logo small{
+.logo img{
+  width:100px;
+  height:75px;
+  object-fit:contain;
   display:block;
-  font-size:9px;
-  letter-spacing:2px;
-  color:white;
+  background:#fff;
+  padding:4px;
+  border-radius:6px;
 }
 
 nav a{
@@ -52,17 +56,20 @@ nav a{
   text-decoration:none;
   margin-left:20px;
   font-size:14px;
+  font-weight:bold;
 }
 
 nav a:hover{
-  color:#d9bd79;
+  color:#e3c77e;
 }
+
+/* HERO */
 
 .hero{
   min-height:620px;
   background:
-  linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.2)),
-  url("Living_Roots_Bridge.jpg") center/cover no-repeat;
+    linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.20)),
+    url("Living_Roots_Bridge.jpg") center/cover no-repeat;
   display:flex;
   align-items:center;
   padding:70px 9%;
@@ -115,6 +122,8 @@ h1{
   color:white;
 }
 
+/* GENERAL SECTIONS */
+
 section{
   padding:75px 9%;
 }
@@ -146,6 +155,8 @@ h2{
   font-size:17px;
 }
 
+/* PACKAGE PRICE */
+
 .price-section{
   text-align:center;
   background:linear-gradient(135deg,#132a1e,#203c2a);
@@ -160,6 +171,7 @@ h2{
   border:1px solid #c5a45e;
   border-radius:12px;
   background:#0b1c14;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
 }
 
 .price-label{
@@ -189,6 +201,8 @@ h2{
   color:#b7c5bb;
   margin-top:15px;
 }
+
+/* DESTINATIONS */
 
 .cards{
   display:grid;
@@ -223,19 +237,31 @@ h2{
   font-size:14px;
 }
 
+/* MEGHALAYA PHOTO */
+
 .gallery{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:20px;
+  max-width:1000px;
+  margin:auto;
 }
 
 .gallery img{
   width:100%;
-  height:280px;
+  height:450px;
   object-fit:cover;
-  border-radius:9px;
-  border:1px solid #c5a45e;
+  border-radius:12px;
+  border:2px solid #c5a45e;
+  display:block;
 }
+
+.photo-caption{
+  text-align:center;
+  color:#d9bd79;
+  margin-top:15px;
+  font-family:Georgia,serif;
+  font-size:18px;
+}
+
+/* ITINERARY */
 
 .itinerary{
   max-width:850px;
@@ -259,10 +285,13 @@ h2{
   color:#d4ddd7;
 }
 
+/* BOOKING */
+
 .booking{
   text-align:center;
   background:linear-gradient(135deg,#10251b,#1b3022);
   border-top:1px solid #c5a45e;
+  border-bottom:1px solid #c5a45e;
 }
 
 .booking p{
@@ -270,6 +299,8 @@ h2{
   margin:15px auto 25px;
   color:#d4ddd7;
 }
+
+/* FOOTER */
 
 footer{
   text-align:center;
@@ -287,12 +318,21 @@ footer strong{
 footer a{
   color:#d9bd79;
   text-decoration:none;
+  margin:0 5px;
 }
 
+/* MOBILE */
+
 @media(max-width:650px){
+
   header{
     flex-direction:column;
     gap:12px;
+  }
+
+  .logo img{
+    width:90px;
+    height:68px;
   }
 
   nav{
@@ -322,17 +362,23 @@ footer a{
   .price{
     font-size:44px;
   }
+
+  .gallery img{
+    height:280px;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-  <div class="logo">
-    MTTA
-    <small>MOUNTAIN TOUR & TRAVEL AGENCY</small>
-  </div>
+
+  <a href="index.html" class="logo">
+    <img src="mtta-logo.png.jpeg" alt="MTTA Official Logo">
+  </a>
 
   <nav>
     <a href="index.html">Home</a>
@@ -341,33 +387,43 @@ footer a{
     <a href="#places">Destinations</a>
     <a href="#booking">Contact</a>
   </nav>
+
 </header>
 
 <!-- HERO SECTION -->
 
 <section class="hero">
+
   <div class="hero-content">
+
     <div class="tag">THE ABODE OF CLOUDS</div>
 
     <h1>Discover The Beauty Of Meghalaya</h1>
 
     <p>
       Explore breathtaking waterfalls, beautiful green valleys,
-      crystal-clear rivers and unforgettable mountain experiences
-      with Mountain Tour & Travel Agency.
+      crystal-clear rivers, living root bridges and unforgettable
+      mountain experiences with Mountain Tour & Travel Agency.
     </p>
 
     <a class="btn" href="#package">EXPLORE PACKAGE</a>
+
     <a class="btn btn-outline" href="#booking">BOOK YOUR TRIP</a>
+
   </div>
+
 </section>
 
 <!-- ABOUT -->
 
 <section id="about">
+
   <div class="section-title">
+
     <span>WELCOME TO NORTHEAST INDIA</span>
+
     <h2>Explore Meghalaya</h2>
+
   </div>
 
   <p class="intro">
@@ -377,24 +433,30 @@ footer a{
     holiday experience for families, couples and adventure lovers.
     Discover the beauty of Meghalaya with MTTA.
   </p>
+
 </section>
 
 <!-- PRICE -->
 
 <section class="price-section" id="package">
+
   <div class="section-title">
+
     <span>YOUR NEXT HOLIDAY STARTS HERE</span>
+
     <h2>Meghalaya Tour Package</h2>
+
   </div>
 
   <div class="price-card">
+
     <div class="price-label">MTTA SPECIAL TOUR PACKAGE</div>
 
     <div class="price">
       ₹14,999 <small>/ Person</small>
     </div>
 
-    <p>Explore Shillong • Cherrapunji • Dawki</p>
+    <p>Shillong • Cherrapunji • Dawki</p>
 
     <p class="price-note">
       Package price per person. Contact MTTA for itinerary,
@@ -405,15 +467,21 @@ footer a{
        href="https://wa.me/916002389420?text=Hello%20MTTA%2C%20I%20am%20interested%20in%20the%20Meghalaya%20Tour%20Package%20at%20Rs.14999%20per%20person.">
        BOOK NOW
     </a>
+
   </div>
+
 </section>
 
 <!-- DESTINATIONS -->
 
 <section id="places">
+
   <div class="section-title">
+
     <span>DISCOVER THE HIDDEN BEAUTY</span>
+
     <h2>Popular Meghalaya Destinations</h2>
+
   </div>
 
   <div class="cards">
@@ -467,57 +535,79 @@ footer a{
     </div>
 
   </div>
+
 </section>
 
-<!-- GALLERY -->
+<!-- MEGHALAYA PHOTO -->
 
 <section>
+
   <div class="section-title">
+
     <span>NATURE • CULTURE • ADVENTURE</span>
-    <h2>Meghalaya Memories</h2>
+
+    <h2>Meghalaya Living Root Bridge</h2>
+
   </div>
 
   <div class="gallery">
-    <img src="Living_Roots_Bridge.jpg"
-         alt="Meghalaya Living Root Bridge">
 
     <img src="Living_Roots_Bridge.jpg"
-         alt="Beautiful Meghalaya natural landscape">
+         alt="Living Root Bridge in Meghalaya, Northeast India">
+
+    <p class="photo-caption">
+      Experience the Natural Wonders of Meghalaya
+    </p>
+
   </div>
+
 </section>
 
-<!-- ITINERARY OVERVIEW -->
+<!-- ITINERARY -->
 
 <section>
+
   <div class="section-title">
+
     <span>PLAN YOUR EXPERIENCE</span>
+
     <h2>Discover The Journey</h2>
+
   </div>
 
   <div class="itinerary">
 
     <div class="day">
+
       <h3>Shillong Experience</h3>
+
       <p>
         Discover Shillong's scenic beauty, local attractions
         and peaceful mountain surroundings.
       </p>
+
     </div>
 
     <div class="day">
+
       <h3>Cherrapunji Exploration</h3>
+
       <p>
         Explore beautiful waterfalls, caves and
         the spectacular landscapes of Cherrapunji.
       </p>
+
     </div>
 
     <div class="day">
+
       <h3>Dawki & Umngot River</h3>
+
       <p>
         Experience the natural beauty of Dawki
         and the crystal-clear Umngot River.
       </p>
+
     </div>
 
     <p class="price-note">
@@ -526,14 +616,19 @@ footer a{
     </p>
 
   </div>
+
 </section>
 
 <!-- BOOKING -->
 
 <section class="booking" id="booking">
+
   <div class="section-title">
+
     <span>THREE BROTHERS, ONE DREAM – ONE JOURNEY</span>
+
     <h2>Book Your Meghalaya Holiday</h2>
+
   </div>
 
   <p>
@@ -547,9 +642,13 @@ footer a{
   </a>
 
   <p>WhatsApp: +91 60023 89420</p>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
   <strong>Mountain Tour & Travel Agency (MTTA)</strong>
 
   <p>Three Brothers, One Dream – One Journey</p>
@@ -557,11 +656,13 @@ footer a{
   <p>
     <a href="index.html">Home</a> |
     <a href="tawang.html">Tawang</a> |
+    <a href="meghalaya.html">Meghalaya</a> |
     <a href="assam.html">Assam</a> |
     <a href="bhutan.html">Bhutan</a>
   </p>
 
   <p>© 2026 MTTA. All Rights Reserved.</p>
+
 </footer>
 
 </body>

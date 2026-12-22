@@ -1768,7 +1768,11 @@ this.setAttribute('aria-hidden','true');
 });
 
 // CURRENT YEAR
-document.getElementById('currentYear')?.textContent=new Date().getFullYear();
+const yearElement = document.getElementById('currentYear');
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
 
 </script>
 

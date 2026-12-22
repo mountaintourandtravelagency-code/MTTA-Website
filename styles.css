@@ -1666,4 +1666,237 @@ footer {
   }
 }
 
+/* ==========================================
+   MTTA NEW FIVE COLOUR THEME
+   NAVY BLUE • BLUE • RED • YELLOW • WHITE
+   ========================================== */
+
+:root {
+  --green: #174a8b;
+  --deep-green: #101d35;
+  --light-green: #ffffff;
+
+  --red: #c62828;
+  --dark-red: #981b1b;
+
+  --blue: #174a8b;
+  --dark-blue: #101d35;
+
+  --yellow: #fdd835;
+  --light-yellow: #fff9df;
+
+  --white: #ffffff;
+  --cream: #f5f7fb;
+  --dark: #101d35;
+  --muted: #586579;
+
+  --border: rgba(16, 29, 53, 0.15);
+}
+
+/* MAIN BACKGROUND */
+
+body {
+  background: var(--white);
+  color: var(--dark);
+}
+
+/* HEADER */
+
+.site-header {
+  background: var(--dark-blue);
+  border-bottom-color: var(--yellow);
+}
+
+#mainNav .nav-book {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+#mainNav .nav-book:hover {
+  background: var(--yellow);
+  border-color: var(--yellow);
+  color: var(--dark-blue);
+}
+
+/* HEADINGS */
+
+h2 em,
+h1 em {
+  color: var(--blue);
+}
+
+.eyebrow {
+  color: var(--red);
+}
+
+/* BUTTONS */
+
+.btn-gold {
+  background: var(--yellow);
+  border-color: var(--yellow);
+  color: var(--dark-blue);
+}
+
+.btn-gold:hover {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--white);
+}
+
+/* HERO */
+
+.hero-bottom {
+  background: rgba(16, 29, 53, 0.90);
+  border-top-color: var(--yellow);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: var(--yellow);
+}
+
+/* ABOUT */
+
+.about-section,
+.heritage-section {
+  background: var(--white);
+}
+
+.about-image {
+  background: linear-gradient(
+    135deg,
+    var(--dark-blue),
+    var(--blue)
+  );
+}
+
+.section-copy h3 {
+  color: var(--blue);
+}
+
+.text-link {
+  color: var(--red);
+}
+
+/* DESTINATIONS */
+
+.destinations-section,
+.services-section {
+  background: var(--blue);
+}
+
+/* PACKAGES */
+
+.packages-section,
+.reviews-section {
+  background: var(--white);
+}
+
+.package-info h3 {
+  color: var(--dark-blue);
+}
+
+.package-type {
+  background: var(--light-yellow);
+  color: var(--red);
+}
+
+/* HERITAGE */
+
+.heritage-card {
+  border-bottom-color: var(--yellow);
+}
+
+/* SERVICES */
+
+.service {
+  background: var(--white);
+  border-top-color: var(--yellow);
+}
+
+.service h3 {
+  color: var(--dark-blue);
+}
+
+/* QUOTE BANNER */
+
+.quote-banner {
+  background: var(--yellow);
+}
+
+.quote-banner .btn {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--white);
+}
+
+/* TRIBUTE */
+
+.tribute-section {
+  background: linear-gradient(
+    135deg,
+    var(--dark-blue),
+    var(--blue)
+  );
+}
+
+/* REVIEWS */
+
+.review-invite {
+  background: #f5f7fb;
+  border-left-color: var(--red);
+}
+
+.review-invite h3 {
+  color: var(--dark-blue);
+}
+
+/* BOOKING */
+
+.booking-section {
+  background: var(--light-yellow);
+}
+
+.booking-intro h2 {
+  color: var(--dark-blue);
+}
+
+.contact-mini {
+  background: var(--dark-blue);
+}
+
+.booking-form {
+  background: var(--white);
+  border-top-color: var(--red);
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  border-color: var(--blue);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark-blue);
+}
+
+.footer-bottom {
+  background: #091426;
+}
+
+/* WHATSAPP */
+
+.floating-whatsapp {
+  background: #168c48;
+  color: var(--white);
+}
+
+.floating-whatsapp:hover {
+  background: var(--yellow);
+  color: var(--dark-blue);
+}
+
 /* ================= END MTTA CSS ================= */
